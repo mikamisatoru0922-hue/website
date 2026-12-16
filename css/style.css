@@ -661,7 +661,14 @@ ul {
     animation: badgePop 0.6s ease-out 1.04s both;
 }
 
-
+    .header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 1.5vw 3vw;
+        z-index: 100;
+    }
 /* ==============================
    PC版
 ============================== */
