@@ -1,0 +1,869 @@
+@charset "UTF-8";
+
+/* ==============================
+   初期設定
+============================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+/* ==============================
+   ヘッダー
+============================== */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3.2vw 3.6vw;
+}
+
+.logo {
+    width: 55%;
+}
+
+
+/* ==============================
+   ハンバーガーメニュー
+============================== */
+
+.hamburger {
+    position: relative;
+    z-index: 101;
+    width: 15.7vw;
+    aspect-ratio: 1;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vw;
+    color: #fff;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.hamburger span:not(.menu-text) {
+    width: 60%;
+    height: 2px;
+    background-color: #fff;
+    border-radius: 100px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.menu-text {
+    font-size: 3.3vw;
+    line-height: 1;
+}
+
+
+/* メニューを開いたとき */
+
+.hamburger.is-open {
+    color: #20b4cc;
+    border-color: #20b4cc;
+}
+
+.hamburger.is-open span:not(.menu-text) {
+    background-color: #20b4cc;
+}
+
+.hamburger.is-open span:nth-child(1) {
+    transform: translateY(calc(0.75vw + 1px)) rotate(30deg);
+}
+
+.hamburger.is-open span:nth-child(2) {
+    transform: translateY(calc(-0.75vw - 1px)) rotate(-30deg);
+}
+
+
+/* ==============================
+   スマホナビゲーション
+============================== */
+
+.global-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    width: 88%;
+    height: 100dvh;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 22vw 8vw 10vw;
+    border-radius: 40px 0 0 40px;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.5s ease, visibility 0.5s;
+    overflow: hidden;
+}
+
+.global-nav.is-open {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.global-nav ul {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    counter-reset: menu;
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+.global-nav li {
+    border-bottom: 1px solid #dceef4;
+    opacity: 0;
+    transform: translateX(20px);
+    transition: opacity 0.4s, transform 0.4s;
+}
+
+.global-nav a {
+    display: flex;
+    align-items: center;
+    gap: 4vw;
+    padding: 5vw 0;
+    color: #203a50;
+    font-size: 5vw;
+    font-weight: bold;
+}
+
+
+/* メニュー番号 */
+
+.global-nav li:not(:last-child) a::before {
+    counter-increment: menu;
+    content: counter(menu, decimal-leading-zero);
+    color: #20b4cc;
+    font-size: 3.5vw;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+
+/* 矢印 */
+
+.global-nav a::after {
+    content: "→";
+    margin-left: auto;
+    color: #20b4cc;
+}
+
+
+/* 説明会申込みボタン */
+
+.global-nav li:last-child {
+    margin-top: 10vw;
+    border: none;
+}
+
+.global-nav li:last-child a {
+    justify-content: center;
+    background-color: #fff000;
+    padding: 4vw;
+    border-radius: 100px;
+    font-size: 4vw;
+}
+
+.global-nav li:last-child span {
+    display: none;
+}
+
+.global-nav li:last-child a::after {
+    display: grid;
+    place-items: center;
+    width: 6vw;
+    height: 6vw;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #20b4cc;
+    margin-left: 0;
+}
+
+
+/* ==============================
+   ナビゲーションアニメーション
+============================== */
+
+.global-nav.is-open li {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.global-nav.is-open li:nth-child(1) {
+    transition-delay: 0.2s;
+}
+
+.global-nav.is-open li:nth-child(2) {
+    transition-delay: 0.3s;
+}
+
+.global-nav.is-open li:nth-child(3) {
+    transition-delay: 0.4s;
+}
+
+.global-nav.is-open li:nth-child(4) {
+    transition-delay: 0.5s;
+}
+
+.global-nav.is-open li:nth-child(5) {
+    transition-delay: 0.6s;
+}
+
+
+/* ==============================
+   ナビゲーションの装飾
+============================== */
+
+/* 水色の円 */
+
+.global-nav::before {
+    content: "";
+    position: absolute;
+    top: -15vw;
+    left: -15vw;
+    width: 55vw;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background-color: #e8faff;
+    pointer-events: none;
+}
+
+
+/* ドット */
+
+.global-nav::after {
+    content: "";
+    position: absolute;
+    right: 4vw;
+    bottom: 5vw;
+    width: 24vw;
+    height: 18vw;
+    background-image: radial-gradient(
+        #82e9f4 2px,
+        transparent 2px
+    );
+    background-size: 12px 12px;
+    pointer-events: none;
+}
+
+
+/* ==============================
+   メニュー背景のぼかし
+============================== */
+
+.header::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    background-color: rgba(20, 70, 100, 0.2);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+}
+
+@media screen and (max-width: 767px) {
+
+    .header:has(.global-nav.is-open)::before {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    body:has(.global-nav.is-open) {
+        overflow: hidden;
+    }
+
+}
+
+
+/* ==============================
+   ヒーロー
+============================== */
+
+.hero {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1125 / 2002;
+    background-image: url(../img/bg-sp.webp);
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+
+/* ==============================
+   ヒーローの女性
+============================== */
+
+.hero-woman {
+    position: absolute;
+    top: 37.1%;
+    left: 22%;
+    width: 61.4%;
+    z-index: 2;
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        #000 90%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        #000 90%,
+        transparent 100%
+    );
+}
+
+
+/* ==============================
+   キャッチコピー
+============================== */
+
+.hero-catch {
+    position: absolute;
+    top: 16%;
+    left: 7.5%;
+    width: 69.5%;
+    margin: 0;
+    z-index: 3;
+}
+
+
+/* マスク */
+
+.catch-row {
+    display: block;
+    overflow: hidden;
+}
+
+.catch-row:nth-child(1) {
+    width: 83%;
+}
+
+.catch-row:nth-child(2) {
+    width: 100%;
+    margin-top: 1vw;
+}
+
+.catch-row:nth-child(3) {
+    width: 67%;
+    margin-top: 3vw;
+    margin-left: 2%;
+}
+
+
+/* 黄色の装飾線 */
+
+.hero-catch .catch-line {
+    position: absolute;
+    top: -9%;
+    left: 57%;
+    width: 12%;
+}
+
+
+/* ==============================
+   メンフィス装飾
+============================== */
+
+.hero-decoration {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-decoration img {
+    position: absolute;
+}
+
+
+/* 右上の斜線 */
+
+.line-right {
+    width: 33%;
+    top: 19.7%;
+    right: 1%;
+}
+
+
+/* 左中央の斜線 */
+
+.line-left {
+    width: 35.5%;
+    top: 56.1%;
+    left: 1%;
+}
+
+
+/* 左下の斜線 */
+
+.line-bottom {
+    width: 33.5%;
+    top: 78.3%;
+    left: 15.3%;
+}
+
+
+/* 円 */
+
+.circle {
+    width: 20.1%;
+    top: 39.9%;
+    left: 7.6%;
+}
+
+
+/* ==============================
+   白いアーチ
+============================== */
+
+.hero-arch {
+    position: absolute;
+    top: 92.5%;
+    left: -1.5%;
+    width: 103%;
+    z-index: 1;
+}
+
+
+/* アーチ下の線を消す */
+
+.hero::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    z-index: 1;
+}
+
+
+/* ==============================
+   アーチの英字
+============================== */
+
+.hero-step {
+    position: relative;
+    width: 86%;
+    margin: -7vw auto 0;
+    z-index: 3;
+}
+
+
+/* ==============================
+   募集バッジ
+============================== */
+
+.hero-badge {
+    position: absolute;
+    right: 4%;
+    bottom: 2%;
+    width: 31%;
+    z-index: 4;
+    filter: drop-shadow(2px 3px 3px #0006);
+}
+
+
+/* ==============================
+   アニメーションの定義
+============================== */
+
+/* キャッチコピー */
+
+@keyframes maskUp {
+    from {
+        transform: translateY(105%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+
+/* 黄色の装飾線 */
+
+@keyframes catchPop {
+    0% {
+        transform: scale(0);
+    }
+
+    42% {
+        transform: scale(1.24);
+    }
+
+    70% {
+        transform: scale(0.9);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* 斜線 */
+
+@keyframes lineIn {
+    from {
+        opacity: 0;
+        transform: translate(-40px, 40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+}
+
+
+/* 円 */
+
+@keyframes circleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* 女性 */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 募集バッジ */
+
+@keyframes badgePop {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+
+    80% {
+        transform: scale(0.96);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* ==============================
+   ヒーローアニメーション C案
+============================== */
+
+.catch-row img {
+    animation: maskUp 0.72s cubic-bezier(.22, .74, .22, 1) both;
+}
+
+.catch-row:nth-child(1) img {
+    animation-delay: 0s;
+}
+
+.catch-row:nth-child(2) img {
+    animation-delay: 0.15s;
+}
+
+.catch-row:nth-child(3) img {
+    animation-delay: 0.3s;
+}
+
+.catch-line {
+    transform-origin: left bottom;
+    animation: catchPop 0.36s ease-out 0.38s both;
+}
+
+.line-right,
+.line-left,
+.line-bottom {
+    animation: lineIn 0.7s ease-out 1.04s both;
+}
+
+.circle {
+    animation: circleIn 0.8s ease-out 1.04s both;
+}
+
+.hero-woman {
+    animation: fadeUp 1s ease-out 1.04s both;
+}
+
+.hero-badge {
+    animation: badgePop 0.6s ease-out 1.04s both;
+}
+
+
+/* ==============================
+   PC版
+============================== */
+
+@media screen and (min-width: 768px) {
+
+    html {
+        scroll-padding-top: 120px;
+    }
+
+
+    /* ヘッダー */
+
+    .header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 1.5vw 3vw;
+        z-index: 100;
+    }
+
+    .logo {
+        width: 17%;
+        max-width: 240px;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .header::before {
+        display: none;
+    }
+
+
+    /* ==============================
+       PCナビゲーション
+    ============================== */
+
+    .global-nav {
+        position: static;
+        width: fit-content;
+        max-width: none;
+        height: auto;
+        padding: 6px 6px 6px 24px;
+        background-color: #fff;
+        border-radius: 100px;
+        transform: none;
+        visibility: visible;
+        overflow: visible;
+        transition: none;
+        box-shadow: 0 4px 20px rgba(0, 70, 130, 0.12);
+    }
+
+    .global-nav ul {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: clamp(35px, 1.2vw, 20px);
+        overflow: visible;
+    }
+
+    .global-nav li {
+        border: none;
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .global-nav a {
+        position: relative;
+        padding: 8px 0;
+        color: #102957;
+        font-size: clamp(13px, 1.1vw, 15px);
+        font-weight: bold;
+        white-space: nowrap;
+        gap: 0;
+        transition: color 0.3s;
+    }
+
+
+    /* スマホ用装飾を非表示 */
+
+    .global-nav::before,
+    .global-nav::after,
+    .global-nav li:not(:last-child) a::before {
+        display: none;
+    }
+
+
+    /* ホバー時の水色の丸 */
+
+    .global-nav li:not(:last-child) a::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 50%;
+        width: 6px;
+        height: 6px;
+        background-color: #00c8ee;
+        border-radius: 50%;
+        transform: translateX(-50%) scale(0);
+        transition: transform 0.3s;
+    }
+
+    .global-nav li:not(:last-child) a:hover {
+        color: #009ed4;
+    }
+
+    .global-nav li:not(:last-child) a:hover::after {
+        transform: translateX(-50%) scale(1);
+    }
+
+
+    /* ==============================
+       説明会・お問い合わせボタン
+    ============================== */
+
+    .global-nav li:last-child {
+        margin: 0;
+    }
+
+    .global-nav li:last-child a {
+        padding: 5px 13px 5px 17px;
+        background: linear-gradient(
+            110deg,
+            #00d9dc,
+            #007bff
+        );
+        border-radius: 100px;
+        color: #fff;
+        font-size: clamp(13px, 1.1vw, 15px);
+        font-weight: bold;
+        gap: 12px;
+    }
+
+    .global-nav li:last-child a::after {
+        content: "→";
+        display: grid;
+        place-items: center;
+        width: 28px;
+        height: 28px;
+        background-color: #fff;
+        color: #008cff;
+        border-radius: 50%;
+        font-size: 18px;
+        font-weight: bold;
+        transition: transform 0.3s;
+    }
+
+    .global-nav li:last-child a:hover::after {
+        transform: translateX(3px);
+    }
+
+
+    /* ==============================
+       PCヒーロー
+    ============================== */
+
+    .hero {
+        aspect-ratio: 1920 / 1080;
+        background-image: url(../img/bg-pc.webp);
+    }
+
+
+    /* 女性 */
+
+    .hero-woman {
+        top: 16%;
+        left: 40.6%;
+        width: 26.7%;
+    }
+
+
+    /* キャッチコピー */
+
+    .hero-catch {
+        top: 19%;
+        left: 6.5%;
+        width: 38%;
+        max-width: 640px;
+    }
+
+    .catch-row:nth-child(2) {
+        margin-top: 0.5vw;
+    }
+
+    .catch-row:nth-child(3) {
+        margin-top: 1.5vw;
+    }
+
+
+    /* 募集バッジ */
+
+    .hero-badge {
+        top: 16%;
+        right: 3.8%;
+        bottom: auto;
+        width: 11.5%;
+        max-width: 190px;
+        filter: drop-shadow(3px 4px 4px #0006);
+    }
+
+}
