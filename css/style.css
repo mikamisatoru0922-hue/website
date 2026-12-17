@@ -39,7 +39,6 @@ ul {
     list-style: none;
 }
 
-
 /* ==============================
    ヘッダー
 ============================== */
@@ -60,7 +59,6 @@ ul {
     width: 55%;
 }
 
-
 /* ==============================
    ハンバーガーメニュー
 ============================== */
@@ -78,7 +76,9 @@ ul {
     align-items: center;
     gap: 1.5vw;
     color: #fff;
-    transition: color 0.3s, border-color 0.3s;
+    transition:
+        color 0.3s,
+        border-color 0.3s;
 }
 
 .hamburger span:not(.menu-text) {
@@ -86,14 +86,15 @@ ul {
     height: 2px;
     background-color: #fff;
     border-radius: 100px;
-    transition: transform 0.3s, background-color 0.3s;
+    transition:
+        transform 0.3s,
+        background-color 0.3s;
 }
 
 .menu-text {
     font-size: 3.3vw;
     line-height: 1;
 }
-
 
 /* メニューを開いたとき */
 
@@ -114,7 +115,6 @@ ul {
     transform: translateY(calc(-0.75vw - 1px)) rotate(-30deg);
 }
 
-
 /* ==============================
    スマホナビゲーション
 ============================== */
@@ -133,7 +133,9 @@ ul {
     border-radius: 40px 0 0 40px;
     transform: translateX(100%);
     visibility: hidden;
-    transition: transform 0.5s ease, visibility 0.5s;
+    transition:
+        transform 0.5s ease,
+        visibility 0.5s;
     overflow: hidden;
 }
 
@@ -155,7 +157,9 @@ ul {
     border-bottom: 1px solid #dceef4;
     opacity: 0;
     transform: translateX(20px);
-    transition: opacity 0.4s, transform 0.4s;
+    transition:
+        opacity 0.4s,
+        transform 0.4s;
 }
 
 .global-nav a {
@@ -168,7 +172,6 @@ ul {
     font-weight: bold;
 }
 
-
 /* メニュー番号 */
 
 .global-nav li:not(:last-child) a::before {
@@ -180,7 +183,6 @@ ul {
     font-style: italic;
 }
 
-
 /* 矢印 */
 
 .global-nav a::after {
@@ -188,7 +190,6 @@ ul {
     margin-left: auto;
     color: #20b4cc;
 }
-
 
 /* 説明会申込みボタン */
 
@@ -220,7 +221,6 @@ ul {
     margin-left: 0;
 }
 
-
 /* ==============================
    ナビゲーションアニメーション
 ============================== */
@@ -250,7 +250,6 @@ ul {
     transition-delay: 0.6s;
 }
 
-
 /* ==============================
    ナビゲーションの装飾
 ============================== */
@@ -269,7 +268,6 @@ ul {
     pointer-events: none;
 }
 
-
 /* ドット */
 
 .global-nav::after {
@@ -279,14 +277,10 @@ ul {
     bottom: 5vw;
     width: 24vw;
     height: 18vw;
-    background-image: radial-gradient(
-        #82e9f4 2px,
-        transparent 2px
-    );
+    background-image: radial-gradient(#82e9f4 2px, transparent 2px);
     background-size: 12px 12px;
     pointer-events: none;
 }
-
 
 /* ==============================
    メニュー背景のぼかし
@@ -306,7 +300,6 @@ ul {
 }
 
 @media screen and (max-width: 767px) {
-
     .header:has(.global-nav.is-open)::before {
         opacity: 1;
         visibility: visible;
@@ -315,9 +308,7 @@ ul {
     body:has(.global-nav.is-open) {
         overflow: hidden;
     }
-
 }
-
 
 /* ==============================
    ヒーロー
@@ -333,7 +324,6 @@ ul {
     overflow: hidden;
 }
 
-
 /* ==============================
    ヒーローの女性
 ============================== */
@@ -345,19 +335,10 @@ ul {
     width: 61.4%;
     z-index: 2;
 
-    -webkit-mask-image: linear-gradient(
-        to bottom,
-        #000 90%,
-        transparent 100%
-    );
+    -webkit-mask-image: linear-gradient(to bottom, #000 90%, transparent 100%);
 
-    mask-image: linear-gradient(
-        to bottom,
-        #000 90%,
-        transparent 100%
-    );
+    mask-image: linear-gradient(to bottom, #000 90%, transparent 100%);
 }
-
 
 /* ==============================
    キャッチコピー
@@ -371,7 +352,6 @@ ul {
     margin: 0;
     z-index: 3;
 }
-
 
 /* マスク */
 
@@ -395,7 +375,6 @@ ul {
     margin-left: 2%;
 }
 
-
 /* 黄色の装飾線 */
 
 .hero-catch .catch-line {
@@ -404,7 +383,6 @@ ul {
     left: 57%;
     width: 12%;
 }
-
 
 /* ==============================
    メンフィス装飾
@@ -421,7 +399,6 @@ ul {
     position: absolute;
 }
 
-
 /* 右上の斜線 */
 
 .line-right {
@@ -429,7 +406,6 @@ ul {
     top: 19.7%;
     right: 1%;
 }
-
 
 /* 左中央の斜線 */
 
@@ -439,7 +415,6 @@ ul {
     left: 1%;
 }
 
-
 /* 左下の斜線 */
 
 .line-bottom {
@@ -448,7 +423,6 @@ ul {
     left: 15.3%;
 }
 
-
 /* 円 */
 
 .circle {
@@ -456,7 +430,6 @@ ul {
     top: 39.9%;
     left: 7.6%;
 }
-
 
 /* ==============================
    白いアーチ
@@ -469,7 +442,6 @@ ul {
     width: 103%;
     z-index: 1;
 }
-
 
 /* アーチ下の線を消す */
 
@@ -484,7 +456,6 @@ ul {
     z-index: 1;
 }
 
-
 /* ==============================
    アーチの英字
 ============================== */
@@ -495,7 +466,6 @@ ul {
     margin: -7vw auto 0;
     z-index: 3;
 }
-
 
 /* ==============================
    募集バッジ
@@ -509,7 +479,6 @@ ul {
     z-index: 4;
     filter: drop-shadow(2px 3px 3px #0006);
 }
-
 
 /* ==============================
    アニメーションの定義
@@ -526,7 +495,6 @@ ul {
         transform: translateY(0);
     }
 }
-
 
 /* 黄色の装飾線 */
 
@@ -548,7 +516,6 @@ ul {
     }
 }
 
-
 /* 斜線 */
 
 @keyframes lineIn {
@@ -562,7 +529,6 @@ ul {
         transform: translate(0, 0);
     }
 }
-
 
 /* 円 */
 
@@ -578,7 +544,6 @@ ul {
     }
 }
 
-
 /* 女性 */
 
 @keyframes fadeUp {
@@ -592,7 +557,6 @@ ul {
         transform: translateY(0);
     }
 }
-
 
 /* 募集バッジ */
 
@@ -617,13 +581,12 @@ ul {
     }
 }
 
-
 /* ==============================
    ヒーローアニメーション C案
 ============================== */
 
 .catch-row img {
-    animation: maskUp 0.72s cubic-bezier(.22, .74, .22, 1) both;
+    animation: maskUp 0.72s cubic-bezier(0.22, 0.74, 0.22, 1) both;
 }
 
 .catch-row:nth-child(1) img {
@@ -661,24 +624,22 @@ ul {
     animation: badgePop 0.6s ease-out 1.04s both;
 }
 
-    .header {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        padding: 1.5vw 3vw;
-        z-index: 100;
-    }
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5vw 3vw;
+    z-index: 100;
+}
 /* ==============================
    PC版
 ============================== */
 
 @media screen and (min-width: 768px) {
-
     html {
         scroll-padding-top: 120px;
     }
-
 
     /* ヘッダー */
 
@@ -703,7 +664,6 @@ ul {
     .header::before {
         display: none;
     }
-
 
     /* ==============================
        PCナビゲーション
@@ -750,7 +710,6 @@ ul {
         transition: color 0.3s;
     }
 
-
     /* スマホ用装飾を非表示 */
 
     .global-nav::before,
@@ -758,7 +717,6 @@ ul {
     .global-nav li:not(:last-child) a::before {
         display: none;
     }
-
 
     /* ホバー時の水色の丸 */
 
@@ -783,7 +741,6 @@ ul {
         transform: translateX(-50%) scale(1);
     }
 
-
     /* ==============================
        説明会・お問い合わせボタン
     ============================== */
@@ -794,11 +751,7 @@ ul {
 
     .global-nav li:last-child a {
         padding: 5px 13px 5px 17px;
-        background: linear-gradient(
-            110deg,
-            #00d9dc,
-            #007bff
-        );
+        background: linear-gradient(110deg, #00d9dc, #007bff);
         border-radius: 100px;
         color: #fff;
         font-size: clamp(13px, 1.1vw, 15px);
@@ -824,7 +777,6 @@ ul {
         transform: translateX(3px);
     }
 
-
     /* ==============================
        PCヒーロー
     ============================== */
@@ -834,7 +786,6 @@ ul {
         background-image: url(../img/bg-pc.webp);
     }
 
-
     /* 女性 */
 
     .hero-woman {
@@ -842,7 +793,6 @@ ul {
         left: 40.6%;
         width: 26.7%;
     }
-
 
     /* キャッチコピー */
 
@@ -861,7 +811,6 @@ ul {
         margin-top: 1.5vw;
     }
 
-
     /* 募集バッジ */
 
     .hero-badge {
@@ -872,7 +821,6 @@ ul {
         max-width: 190px;
         filter: drop-shadow(3px 4px 4px #0006);
     }
-
 }
 /* =====================
    学校紹介
@@ -1060,5 +1008,974 @@ ul {
 
     .reason-slider li {
         flex-basis: calc(25% - 15px);
+    }
+}
+/* =====================
+   COURSE コース紹介
+===================== */
+
+.course {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 48vw 0 70px;
+    background-color: #10b9bc;
+    background-image: url(../img/course-bg.webp);
+    background-size: 108% auto;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+/* 白いアーチ */
+.course-arch {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: auto;
+    transform: scaleY(-1);
+    pointer-events: none;
+}
+
+.course-inner {
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 見出し */
+.course-title {
+    position: relative;
+    width: 90%;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* COURSE 英字 */
+.course-title-en {
+    display: block;
+    width: 100%;
+    height: auto;
+    mix-blend-mode: overlay;
+}
+
+/* コース紹介 日本語 */
+.course-title-jp {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 36%;
+    height: auto;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+    .course {
+        padding: 220px 0 100px;
+    }
+
+    .course-arch {
+        height: 110px;
+    }
+
+    .course-title {
+        max-width: 500px;
+    }
+}
+.course-text {
+    max-width: 650px;
+    margin: 24px auto 32px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #fff;
+}
+
+.course-text span {
+    color: #ffff00;
+    font-weight: bold;
+}
+
+@media screen and (min-width: 768px) {
+    .course-text {
+        font-size: 17px;
+        text-align: center;
+    }
+}
+/* =====================
+   コース紹介カード
+===================== */
+
+.course-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.course-card {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.course-card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* カード内テキスト */
+.course-card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 16px 8px 8px;
+    color: #333;
+}
+
+.course-card-category {
+    margin: 0;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.course-card-title {
+    margin: 4px 0 16px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #19afd0;
+}
+
+.course-card-body h4 {
+    margin: 12px 0 6px;
+    font-size: 15px;
+    color: #19afd0;
+}
+
+.course-card-body h4::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 6px;
+    border-radius: 50%;
+    background-color: #19afd0;
+}
+
+.course-card-body p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* おすすめリスト */
+.course-card-body h5 {
+    align-self: flex-start;
+    margin: 20px 0 8px;
+    padding: 3px 8px;
+    font-size: 12px;
+    color: #159bb9;
+    background-color: #e4f6fa;
+}
+
+.course-card-body ul {
+    margin: 0 0 24px;
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.9;
+    list-style-type: disc;
+}
+
+/* コース詳細ボタン */
+.course-card-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: auto;
+    padding: 10px 16px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #08c6d1, #219ee5);
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.course-card-btn span {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #219ee5;
+    font-size: 18px;
+    line-height: 1;
+    padding-bottom: 3px;
+    box-sizing: border-box;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+    .course-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    .course-card {
+        padding: 16px;
+    }
+
+    .course-card-title {
+        font-size: 24px;
+    }
+
+    .course-card-body p,
+    .course-card-body ul {
+        font-size: 15px;
+    }
+}
+/* =====================
+   スクロール時のヘッダー
+===================== */
+
+.header {
+    background-color: transparent;
+    transition: padding 0.5s ease;
+}
+
+/* 浮遊する白い背景 */
+.header::after {
+    content: "";
+    position: absolute;
+    inset: 6px 10px;
+    z-index: -1;
+    border-radius: 20px;
+
+    background-color: rgba(255, 255, 255, 0.93);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+
+    box-shadow: 0 4px 20px rgba(0, 50, 80, 0.1);
+
+    opacity: 0;
+    transform: translateY(-5px);
+    pointer-events: none;
+
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+/* スクロール後 */
+.header.is-scrolled {
+    padding: 12px 22px;
+}
+
+.header.is-scrolled::after {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ロゴ */
+.logo {
+    transition: width 0.5s ease, max-width 0.5s ease;
+}
+
+.header.is-scrolled .logo {
+    width: 44%;
+}
+
+/* ハンバーガー */
+.hamburger {
+    transition:
+        color 0.5s,
+        border-color 0.5s,
+        width 0.5s ease;
+}
+
+.menu-text {
+    transition: font-size 0.5s ease;
+}
+
+.header.is-scrolled .hamburger {
+    width: clamp(44px, 12vw, 58px);
+}
+
+.header.is-scrolled .menu-text {
+    font-size: clamp(9px, 2.6vw, 12px);
+}
+
+/* 濃紺に変更 */
+.header.is-scrolled .hamburger:not(.is-open) {
+    color: #102957;
+    border-color: #102957;
+}
+
+.header.is-scrolled .hamburger:not(.is-open) span:not(.menu-text) {
+    background-color: #102957;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+
+    .header.is-scrolled {
+        padding: 16px 3vw;
+    }
+
+    .header::after {
+        inset: 6px 1.8vw;
+        border-radius: 50px;
+    }
+
+    .header.is-scrolled .logo {
+        width: 15%;
+        max-width: 185px;
+    }
+
+    .header.is-scrolled .global-nav {
+        background-color: transparent;
+        box-shadow: none;
+    }
+}
+/* =====================
+   説明会申込みカード
+===================== */
+
+.briefing-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 30% minmax(0, 1fr);
+    max-width: 700px;
+    margin: 84px auto 0;
+    padding: 12px;
+
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background:
+        linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(110deg, #bb91f2, #17c8de) border-box;
+}
+
+/* 女性の画像 */
+.briefing-woman {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 32%;
+    height: auto;
+}
+
+/* テキスト部分 */
+.briefing-content {
+    position: relative;
+    grid-column: 2;
+    min-width: 0;
+}
+
+.briefing-sub {
+    margin: 0 0 4px;
+    font-size: 10px;
+    color: #555;
+}
+
+.briefing-title {
+    margin: 0 0 10px;
+    font-size: clamp(13px, 3.8vw, 18px);
+    line-height: 1.5;
+    color: #19afd0;
+}
+
+/* 申込みボタン */
+.briefing-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #b394eb, #14bed6);
+    color: #fff;
+    font-size: clamp(11px, 3.1vw, 14px);
+    font-weight: bold;
+}
+
+.briefing-btn span {
+    display: grid;
+    place-items: center;
+    flex: 0 0 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #19afd0;
+    font-size: 15px;
+    line-height: 1;
+    padding-bottom: 3px;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+
+    .briefing-card {
+        margin-top: 95px;
+        padding: 22px 24px;
+    }
+
+    .briefing-woman {
+        width: 30%;
+    }
+
+    .briefing-sub {
+        font-size: 14px;
+    }
+
+    .briefing-title {
+        font-size: 26px;
+    }
+
+    .briefing-btn {
+        padding: 12px;
+        font-size: 16px;
+    }
+}
+/* =====================
+   FLOW 受講までの流れ
+===================== */
+
+.flow {
+    background-color: #fff;
+    padding: 60px 0 70px;
+}
+
+.flow-inner {
+    width: 88%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* 見出し */
+.flow-title {
+    width: 70%;
+    max-width: 320px;
+    margin: 0 auto 40px;
+}
+
+.flow-list-wrap {
+    position: relative;
+}
+
+/* ステップ一覧 */
+.flow-list {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: 36px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.flow-step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+}
+
+/* 丸い番号 */
+.flow-number {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #12c8dc, #159bc8);
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* ステップの見出し */
+.flow-step-text h3 {
+    margin: 4px 0 8px;
+    font-size: clamp(15px, 4.2vw, 20px);
+    line-height: 1.5;
+    color: #119eb7;
+}
+
+/* 説明文 */
+.flow-step-text p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* ステップをつなぐ縦線 */
+.flow-step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 52px;
+    bottom: -24px;
+    left: 21px;
+    width: 2px;
+    background-color: #7bd9e8;
+}
+
+/* 矢印の先端 */
+.flow-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    bottom: -24px;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid #7bd9e8;
+    border-bottom: 2px solid #7bd9e8;
+    transform: rotate(45deg);
+}
+
+/* 女性のための余白 */
+.flow-step:nth-child(2),
+.flow-step:nth-child(3) {
+    padding-right: 34%;
+}
+
+/* 走る女性 */
+.flow-runner {
+    position: absolute;
+    top: 11%;
+    right: -20px;
+    width: 46%;
+    max-height: 75%;
+    object-fit: contain;
+    height: auto;
+    pointer-events: none;
+}
+
+
+/* =====================
+   PC版
+===================== */
+
+@media screen and (min-width: 1000px) {
+
+    .flow {
+        padding: 90px 0 100px;
+    }
+
+    .flow-list-wrap {
+        padding-top: 160px;
+    }
+
+    .flow-list {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .flow-step {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .flow-step:nth-child(2),
+    .flow-step:nth-child(3) {
+        padding-right: 0;
+    }
+
+    .flow-step-text h3 {
+        font-size: 17px;
+    }
+
+    .flow-step-text p {
+        font-size: 14px;
+    }
+
+    /* PCの横線 */
+    .flow-step:not(:last-child)::after {
+        top: 21px;
+        bottom: auto;
+        left: calc(50% + 30px);
+        width: calc(100% - 36px);
+        height: 2px;
+    }
+
+    /* 右向き矢印 */
+    .flow-step:not(:last-child)::before {
+        top: 18px;
+        bottom: auto;
+        left: calc(150% - 10px);
+        transform: rotate(-45deg);
+    }
+
+    /* PCの女性 */
+    .flow-runner {
+        top: 0;
+        right: 32%;
+        width: 145px;
+        max-height: 150px;
+    }
+}
+/* =====================
+   ACCESS アクセス
+===================== */
+
+.access {
+    padding: 32px 0 48px;
+    background-color: #16bedb;
+    background-image: url(../img/access-bg.webp);
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.access-inner {
+    width: 88%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 見出し */
+.access-title {
+    width: 78%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+/* 説明文 */
+.access-text {
+    margin: 16px auto 0;
+    color: #fff;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.8;
+}
+
+/* 白い情報カード */
+.access-card {
+    margin: clamp(85px, 25vw, 130px) auto 0;
+    padding: 18px 14px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 60, 100, 0.1);
+}
+
+/* アクセス情報 */
+.access-info {
+    margin: 0;
+}
+
+.access-row {
+    display: grid;
+    grid-template-columns: 35% minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid #c6edf4;
+}
+
+.access-row:last-child {
+    border-bottom: none;
+}
+
+/* 所在地・最寄り駅・営業時間 */
+.access-row dt {
+    display: flex;
+    align-items: center;
+    align-self: start;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #102957;
+}
+
+/* アイコン */
+.access-row dt img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+/* 詳細テキスト */
+.access-row dd {
+    margin: 0;
+    padding-left: 10px;
+    border-left: 2px solid #65d4ef;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Googleマップ */
+.access-map-title {
+    margin: 16px 0 10px;
+    font-size: 20px;
+    color: #07add5;
+}
+
+.access-map {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 8;
+    background-color: #ccc;
+    overflow: hidden;
+}
+
+.access-map iframe {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+
+    .access {
+        padding: 60px 0 80px;
+        background-size: cover;
+        background-position: center 32%;
+    }
+
+    .access-text {
+        font-size: 17px;
+    }
+
+    .access-card {
+        max-width: 800px;
+        padding: 30px;
+    }
+
+    .access-row {
+        grid-template-columns: 200px 1fr;
+        padding: 20px 0;
+    }
+
+    .access-row dt {
+        font-size: 17px;
+        gap: 12px;
+    }
+
+    .access-row dt img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .access-row dd {
+        font-size: 16px;
+        padding-left: 20px;
+    }
+}
+@media screen and (max-width: 767px) {
+    .access-card {
+        margin-top: clamp(145px, 45vw, 200px);
+    }
+}
+/* =====================
+   NEWS 新着情報
+===================== */
+
+.news {
+    background-color: #fff;
+    padding: 60px 0 70px;
+}
+
+.news-inner {
+    width: 88%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 見出し */
+.news-title {
+    width: 70%;
+    max-width: 320px;
+    margin: 0 auto 32px;
+}
+
+/* 新着情報一覧 */
+.news-list {
+    margin: 0;
+    padding: 0 16px;
+    list-style: none;
+    border: 1px solid #29bad5;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 16px rgba(0, 100, 140, 0.1);
+}
+
+.news-list li:not(:last-child) {
+    border-bottom: 1px solid #dcecf2;
+}
+
+.news-list li a {
+    display: block;
+    padding: 16px 0;
+}
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* カテゴリー */
+.news-category {
+    padding: 3px 10px;
+    border-radius: 30px;
+    background-color: #19b4d3;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* 日付 */
+.news-meta time {
+    font-size: 12px;
+    color: #777;
+}
+
+/* 投稿タイトル */
+.news-list p {
+    margin: 8px 0 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #333;
+    transition: color 0.3s;
+}
+
+.news-list a:hover p {
+    color: #19b4d3;
+}
+
+/* 新着情報一覧ボタン */
+.news-more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 260px;
+    margin: 24px auto 0;
+    padding: 12px 18px;
+    border: 1px solid #19b4d3;
+    border-radius: 50px;
+    color: #19b4d3;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.news-more:hover {
+    background-color: #19b4d3;
+    color: #fff;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+
+    .news {
+        padding: 90px 0 100px;
+    }
+
+    .news-list {
+        padding: 0 24px;
+    }
+
+    .news-list li a {
+        display: grid;
+        grid-template-columns: 190px minmax(0, 1fr);
+        align-items: center;
+        gap: 20px;
+        padding: 22px 0;
+    }
+
+    .news-list p {
+        margin: 0;
+        font-size: 16px;
+    }
+}
+/* =====================
+   フッター
+===================== */
+
+.footer {
+    padding: 40px 0 20px;
+    background-color: #eff9fc;
+    border-top: 1px solid #cceef4;
+}
+
+.footer-inner {
+    width: 88%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ロゴ */
+.footer-logo {
+    display: block;
+    width: 210px;
+    max-width: 65%;
+    margin: 0 auto 30px;
+}
+
+/* ナビゲーション */
+.footer-nav ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+    text-align: center;
+}
+
+.footer-nav a {
+    color: #102957;
+    font-size: 13px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+    color: #19b4d3;
+}
+
+/* コピーライト */
+.footer-copy {
+    margin: 30px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid #cceef4;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+
+    .footer {
+        padding: 50px 0 24px;
+    }
+
+    .footer-logo {
+        width: 240px;
+    }
+
+    .footer-nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    .footer-nav a {
+        font-size: 14px;
     }
 }

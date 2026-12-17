@@ -39,3 +39,22 @@ document.addEventListener("keydown", (e) => {
         hamburger.focus();
     }
 });
+/* スクロール時のヘッダー */
+
+const header = document.querySelector(".header");
+const hero = document.querySelector(".hero");
+
+const updateHeader = () => {
+    const heroBottom = hero.getBoundingClientRect().bottom;
+
+    header.classList.toggle(
+        "is-scrolled",
+        heroBottom <= 70
+    );
+};
+
+window.addEventListener("scroll", updateHeader, { passive: true });
+window.addEventListener("resize", updateHeader);
+window.addEventListener("load", updateHeader);
+
+updateHeader();
