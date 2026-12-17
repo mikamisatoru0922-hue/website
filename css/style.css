@@ -1979,3 +1979,89 @@ ul {
         font-size: 14px;
     }
 }
+
+/* =====================
+   追従する説明会申込みカード
+===================== */
+
+.floating-briefing {
+    position: fixed;
+    left: 50%;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    z-index: 90;
+    width: 88%;
+    max-width: 390px;
+    margin: 0;
+    padding: 10px;
+    box-shadow: 0 5px 20px rgba(0, 60, 100, 0.18);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translate(-50%, 20px);
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s ease,
+        visibility 0.5s;
+}
+
+.floating-briefing.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate(-50%, 0);
+}
+
+.floating-briefing .briefing-woman {
+    width: 32%;
+    height: auto;
+    max-height: 160px;
+    object-fit: contain;
+    object-position: left bottom;
+    pointer-events: none;
+}
+
+.floating-briefing .briefing-sub {
+    font-size: 10px;
+    margin: 0 0 3px;
+}
+
+.floating-briefing .briefing-title {
+    font-size: clamp(12px, 3.7vw, 17px);
+    margin: 0 0 7px;
+}
+
+.floating-briefing .briefing-btn {
+    font-size: 12px;
+    padding: 7px 8px;
+    gap: 6px;
+}
+
+.floating-briefing-close {
+    position: absolute;
+    top: -10px;
+    right: -8px;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #fff;
+    color: #102957;
+    box-shadow: 0 2px 8px #0002;
+    font-size: 22px;
+    line-height: 1;
+}
+
+@media screen and (min-width: 768px) {
+    .floating-briefing {
+        right: 24px;
+        bottom: 24px;
+        left: auto;
+        transform: translateY(20px);
+    }
+
+    .floating-briefing.is-visible {
+        transform: translateY(0);
+    }
+}
