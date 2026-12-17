@@ -58,3 +58,31 @@ window.addEventListener("resize", updateHeader);
 window.addEventListener("load", updateHeader);
 
 updateHeader();
+/* 追従する説明会申込みボタン */
+
+const floatingBriefing = document.querySelector(".floating-briefing");
+const floatingClose = document.querySelector(".floating-briefing-close");
+
+let isBriefingClosed = false;
+
+const updateFloatingBriefing = () => {
+    const heroBottom = hero.getBoundingClientRect().bottom;
+    const footerTop = document.querySelector(".footer").getBoundingClientRect().top;
+
+    floatingBriefing.classList.toggle(
+        "is-visible",
+        heroBottom <= 70 &&
+        footerTop >= window.innerHeight &&
+        !isBriefingClosed
+    );
+};
+
+window.addEventListener("scroll", updateFloatingBriefing, { passive: true });
+window.addEventListener("resize", updateFloatingBriefing);
+
+floatingClose.addEventListener("click", () => {
+    isBriefingClosed = true;
+    floatingBriefing.classList.remove("is-visible");
+});
+
+updateFloatingBriefing();
