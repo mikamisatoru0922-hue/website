@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="145" viewBox="0 0 1920 145"><path d="M0 100 C320 12 640 0 960 0 C1280 0 1600 12 1920 100 V145 H0 Z" fill="#fff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 250" preserveAspectRatio="none">
+<path fill="#fff" opacity=".58" d="M0 220 C300 77 640 0 960 0 S1620 77 1920 220 V250H0Z"/>
+<path fill="#fff" d="M0 247 C300 101 640 27 960 27 S1620 101 1920 247 V250H0Z"/>
+</svg>
