@@ -866,8 +866,8 @@ ul {
 
 /* ノートパソコンの装飾 */
 .intro-laptop {
-    width: 23%;
-    max-width: 150px;
+    width: 30%;
+    max-width: 200px;
     height: auto;
     flex-shrink: 0;
 }
@@ -1544,14 +1544,14 @@ ul {
 /* 女性のための余白 */
 .flow-step:nth-child(2),
 .flow-step:nth-child(3) {
-    padding-right: 34%;
+    padding-right: 30%;
 }
 
 /* 走る女性 */
 .flow-runner {
     position: absolute;
     top: 11%;
-    right: -20px;
+    right: -50px;
     width: 46%;
     max-height: 75%;
     object-fit: contain;
@@ -1989,8 +1989,8 @@ ul {
     left: 50%;
     bottom: calc(14px + env(safe-area-inset-bottom, 0px));
     z-index: 90;
-    width: 88%;
-    max-width: 390px;
+    width: 80%;
+    max-width: 450px;
     margin: 0;
     padding: 10px;
     box-shadow: 0 5px 20px rgba(0, 60, 100, 0.18);
@@ -2021,8 +2021,8 @@ ul {
 }
 
 .floating-briefing .briefing-sub {
-    font-size: 10px;
-    margin: 0 0 3px;
+    font-size: 11px;
+    margin:0;
 }
 
 .floating-briefing .briefing-title {
