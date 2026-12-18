@@ -399,36 +399,51 @@ ul {
     position: absolute;
 }
 
-/* 右上の斜線 */
-
-.line-right {
-    width: 33%;
-    top: 19.7%;
-    right: 1%;
+/* メンフィス：同じSVGをPC・スマホで使用 */
+.hero-decoration {
+    --line-angle: -45deg; /* すべての斜線の角度 */
+    --line-thickness: 2vw;
 }
 
-/* 左中央の斜線 */
-
-.line-left {
-    width: 35.5%;
-    top: 56.1%;
-    left: 1%;
+.memphis-line {
+    left: var(--x);
+    top: var(--y);
+    width: var(--length);
+    height: var(--line-thickness);
+    object-fit: fill;
+    border-radius: 999px;
+    transform: translate(-50%, -50%) rotate(var(--line-angle));
 }
 
-/* 左下の斜線 */
+/* スマホ：各斜線の中心位置と長さ */
+.line-01 { --x: 89%; --y: 26%; --length: 30%; } /* 右上・水色 */
+.line-02 { --x: 82%; --y: 34%; --length: 31%; } /* 右上・黄色 */
+.line-03 { --x: 80%; --y: 41%; --length: 33%; } /* 右上・白 */
+.line-04 { --x: 25%; --y: 62%; --length: 33%; } /* 左・水色 */
+.line-05 { --x: 14%; --y: 74%; --length: 35%; } /* 左・黄色 */
+.line-07 { --x: 24%; --y: 87%; --length: 22%; } /* 左下・黄色 */
+.line-08 { --x: 31%; --y: 87%; --length: 19%; } /* 左下・水色 */
 
-.line-bottom {
-    width: 33.5%;
-    top: 78.3%;
-    left: 15.3%;
+/* PCにだけ使う装飾 */
+.line-06, .line-09, .memphis-dots {
+    display: none;
 }
 
-/* 円 */
-
-.circle {
-    width: 20.1%;
-    top: 39.9%;
-    left: 7.6%;
+/* 円とドットも個別に配置 */
+.memphis-shape {
+    left: var(--x);
+    top: var(--y);
+    width: var(--size);
+    height: auto;
+    transform: translate(-50%, -50%);
+    opacity: var(--shape-opacity, 1);
+}
+.memphis-ring {
+    --x: 20%; --y: 46%; --size: 19%;
+}
+.memphis-disc {
+    --x: 13%; --y: 41%; --size: 8%;
+    --shape-opacity: .75;
 }
 
 /* ==============================
@@ -475,7 +490,9 @@ ul {
     position: absolute;
     right: 4%;
     bottom: 2%;
+    bottom: max(2%, 12px, calc(100% - 100svh + 16px));
     width: 31%;
+    width: min(31%, 24svh);
     z-index: 4;
     filter: drop-shadow(2px 3px 3px #0006);
 }
@@ -516,31 +533,27 @@ ul {
     }
 }
 
-/* 斜線 */
-
-@keyframes lineIn {
+/* 斜線：出現中も角度を統一 */
+@keyframes memphisLineIn {
     from {
         opacity: 0;
-        transform: translate(-40px, 40px);
+        transform: translate(calc(-50% - 30px), calc(-50% + 30px)) rotate(var(--line-angle));
     }
-
     to {
         opacity: 1;
-        transform: translate(0, 0);
+        transform: translate(-50%, -50%) rotate(var(--line-angle));
     }
 }
 
-/* 円 */
-
-@keyframes circleIn {
+/* 円・ドット */
+@keyframes memphisShapeIn {
     from {
         opacity: 0;
-        transform: scale(0.5);
+        transform: translate(-50%, -50%) scale(.5);
     }
-
     to {
-        opacity: 1;
-        transform: scale(1);
+        opacity: var(--shape-opacity, 1);
+        transform: translate(-50%, -50%) scale(1);
     }
 }
 
@@ -606,14 +619,12 @@ ul {
     animation: catchPop 0.36s ease-out 0.38s both;
 }
 
-.line-right,
-.line-left,
-.line-bottom {
-    animation: lineIn 0.7s ease-out 1.04s both;
+.memphis-line {
+    animation: memphisLineIn 0.7s ease-out 1.04s both;
 }
 
-.circle {
-    animation: circleIn 0.8s ease-out 1.04s both;
+.memphis-shape {
+    animation: memphisShapeIn 0.8s ease-out 1.04s both;
 }
 
 .hero-woman {
@@ -786,21 +797,21 @@ ul {
         background-image: url(../img/bg-pc.webp);
     }
 
-    /* 女性 */
-
+    /* 女性：カンプに合わせて上に配置し、下端を白に溶け込ませる */
     .hero-woman {
-        top: 16%;
+        top: 13.3%;
         left: 40.6%;
         width: 26.7%;
+        -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 88%);
+        mask-image: linear-gradient(to bottom, #000 72%, transparent 88%);
     }
 
     /* キャッチコピー */
-
     .hero-catch {
-        top: 19%;
+        top: 18%;
         left: 6.5%;
         width: 38%;
-        max-width: 640px;
+        max-width: 740px;
     }
 
     .catch-row:nth-child(2) {
@@ -811,14 +822,66 @@ ul {
         margin-top: 1.5vw;
     }
 
-    /* 募集バッジ */
+    /* PC：スマホと同じ素材、同じ45度。座標と長さのみ変更 */
+    .hero-decoration {
+        --line-thickness: 1.25vw;
+    }
 
+    .line-01 { --x: 90.9%; --y: 20.8%; --length: 11.1%; }
+    .line-02 { --x: 81.2%; --y: 47.7%; --length: 31.2%; }
+    .line-03 { --x: 88%; --y: 46.1%; --length: 30.9%; }
+    .line-04 { --x: 3.4%; --y: 67%; --length: 17.7%; }
+    .line-06 { --x: 5.7%; --y: 71.9%; --length: 19.9%; }
+    .line-07 { --x: 61.5%; --y: 45.4%; --length: 14.7%; }
+    .line-09 { --x: 39.7%; --y: 72.8%; --length: 15.2%; }
+
+    .line-05, .line-08 {
+        display: none; /* スマホのみ */
+    }
+
+    .line-06, .line-09, .memphis-dots {
+        display: block; /* PCのみ */
+    }
+
+    .memphis-ring {
+        --x: 27.9%; --y: 63.1%; --size: 11.8%;
+        --shape-opacity: .45;
+    }
+
+    .memphis-disc {
+        --x: 20.6%; --y: 69.5%; --size: 9%;
+        --shape-opacity: .25;
+    }
+
+    .memphis-dots {
+        --x: 79%; --y: 22.5%; --size: 10.3%;
+        --shape-opacity: .9;
+    }
+
+    /* PC専用の二重アーチ */
+    .hero-arch {
+        top: auto;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+
+    /* アーチに合わせたPC専用英字 */
+    .hero-step {
+        width: 56%;
+        max-width: 1120px;
+        margin: -6vw auto 0;
+    }
+
+    /* 募集バッジを右下へ */
     .hero-badge {
-        top: 16%;
-        right: 3.8%;
-        bottom: auto;
+        top: auto;
+        right: 6%;
+        bottom: 17%;
+        bottom: max(17%, calc(100% - 100svh + 16px));
         width: 11.5%;
-        max-width: 190px;
+        width: min(11.5%, 220px, 24svh);
+        max-width: 220px;
         filter: drop-shadow(3px 4px 4px #0006);
     }
 }
@@ -885,26 +948,149 @@ ul {
     font-weight: bold;
 }
 
-/* PC版 */
+/* 学校紹介のメンフィス装飾 */
+.intro {
+    position: relative;
+}
+
+.intro-inner {
+    position: relative;
+    z-index: 1;
+}
+
+.intro-decoration {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.intro-line {
+    position: absolute;
+    height: 8px;
+    object-fit: fill;
+    border-radius: 100px;
+    transform: rotate(-45deg);
+    opacity: 0.65;
+}
+
+/* スマホ：斜線だけを両端に配置 */
+.il-01 {
+    top: 12%;
+    left: -35px;
+    width: 65px;
+}
+
+.il-03 {
+    bottom: 7%;
+    right: -30px;
+    width: 65px;
+}
+
+.il-02,
+.il-04,
+.intro-circle,
+.intro-dots {
+    display: none;
+}
+
+/* PC版：左に見出し・本文、右にパソコン画像 */
 @media screen and (min-width: 768px) {
     .intro {
         padding: 100px 0 60px;
     }
 
-    .intro-heading h2 {
-        font-size: 36px;
-        padding-left: 24px;
+    .intro-inner {
+        max-width: 760px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 34%;
+        column-gap: 36px;
+        row-gap: 20px;
+        align-items: center;
     }
 
-    .intro-laptop {
-        max-width: 180px;
+    .intro-heading {
+        display: contents;
+    }
+
+    .intro-heading h2 {
+        font-size: clamp(25px, 3.2vw, 36px);
+        padding-left: 24px;
+        grid-column: 1;
+        grid-row: 1;
     }
 
     .intro-text {
         font-size: 17px;
-        margin-top: 30px;
+        grid-column: 1;
+        grid-row: 2;
+        margin: 0;
+    }
+
+    .intro-laptop {
+        grid-column: 2;
+        grid-row: 1 / 3;
+        width: 100%;
+        max-width: none;
     }
 }
+
+/* PC版：広い画面では左右にメンフィスを追加 */
+@media screen and (min-width: 1100px) {
+    .intro-line {
+        height: 14px;
+    }
+
+    .il-01 {
+        top: 20%;
+        left: -35px;
+        width: 150px;
+    }
+
+    .il-02 {
+        display: block;
+        top: 55%;
+        left: -45px;
+        width: 130px;
+    }
+
+    .il-03 {
+        bottom: 12%;
+        right: 9%;
+        width: 150px;
+    }
+
+    .il-04 {
+        display: block;
+        bottom: 35%;
+        right: -30px;
+        width: 210px;
+    }
+
+    .intro-circle {
+        display: block;
+        position: absolute;
+        top: 40%;
+        left: max(4%, calc((100% - 760px) / 2 - 180px));
+        width: 100px;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background-color: #20bfd5;
+        opacity: 0.3;
+    }
+
+    .intro-dots {
+        display: block;
+        position: absolute;
+        top: 58%;
+        left: max(8%, calc((100% - 760px) / 2 - 90px));
+        width: 64px;
+        height: 44px;
+        background-image: radial-gradient(#17b2d1 2px, transparent 2px);
+        background-size: 8px 8px;
+    }
+}
+
 /* =====================
    REASON
 ===================== */
@@ -1450,6 +1636,7 @@ ul {
 .flow {
     background-color: #fff;
     padding: 60px 0 70px;
+    overflow: hidden;
 }
 
 .flow-inner {
@@ -1909,77 +2096,172 @@ ul {
 ===================== */
 
 .footer {
-    padding: 40px 0 20px;
+    padding: 40px 0 24px;
     background-color: #eff9fc;
-    border-top: 1px solid #cceef4;
+    border-top: 3px solid #16c2d5;
+    color: #102957;
 }
 
 .footer-inner {
     width: 88%;
-    max-width: 1100px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
-/* ロゴ */
-.footer-logo {
-    display: block;
-    width: 210px;
-    max-width: 65%;
-    margin: 0 auto 30px;
+/* 会社情報とナビゲーション */
+.footer-main {
+    display: grid;
+    gap: 26px;
 }
 
-/* ナビゲーション */
+/* 会社ロゴ */
+.footer-logo {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    margin: 0 0 20px;
+}
+
+.footer-company-name {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.footer-address {
+    font-size: 13px;
+    font-style: normal;
+    line-height: 1.8;
+}
+
+.footer-tel {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* メインナビゲーション */
+.footer-nav {
+    padding-top: 24px;
+    border-top: 1px solid #b5e2ee;
+}
+
 .footer-nav ul {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px 12px;
-    text-align: center;
 }
 
 .footer-nav a {
-    color: #102957;
     font-size: 13px;
     font-weight: bold;
     transition: color 0.3s;
 }
 
-.footer-nav a:hover {
+/* フッター下段 */
+.footer-bottom {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #b5e2ee;
+}
+
+.footer-sub-nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+}
+
+.footer-sub-nav a {
+    font-size: 11px;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
     color: #19b4d3;
 }
 
 /* コピーライト */
 .footer-copy {
-    margin: 30px 0 0;
-    padding-top: 18px;
-    border-top: 1px solid #cceef4;
+    margin: 24px 0 0;
     text-align: center;
     font-size: 12px;
-    color: #666;
+    color: #555;
 }
 
-/* PC版 */
+/* =====================
+   PC版
+===================== */
+
 @media screen and (min-width: 768px) {
 
     .footer {
-        padding: 50px 0 24px;
+        padding: 60px 0 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 40% minmax(0, 1fr);
+        align-items: center;
+        gap: 0;
+    }
+
+    .footer-company {
+        padding-right: 25px;
     }
 
     .footer-logo {
-        width: 240px;
+        width: 260px;
+    }
+
+    .footer-company-name {
+        font-size: 17px;
+    }
+
+    .footer-address {
+        font-size: 14px;
+    }
+
+    .footer-tel {
+        font-size: 24px;
+    }
+
+    .footer-nav {
+        padding: 15px 0 15px 4vw;
+        border-top: none;
+        border-left: 1px solid #b5e2ee;
     }
 
     .footer-nav ul {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 24px;
+        gap: 32px 24px;
     }
 
     .footer-nav a {
         font-size: 14px;
     }
-}
 
+    .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .footer-copy {
+        order: -1;
+        margin: 0;
+        text-align: left;
+    }
+
+    .footer-sub-nav a {
+        font-size: 12px;
+    }
+
+    .footer-sub-nav li + li {
+        padding-left: 14px;
+        border-left: 1px solid #81cfe0;
+    }
+}
 /* =====================
    追従する説明会申込みカード
 ===================== */
@@ -1990,7 +2272,7 @@ ul {
     bottom: calc(14px + env(safe-area-inset-bottom, 0px));
     z-index: 90;
     width: 80%;
-    max-width: 450px;
+    max-width: 330px;
     margin: 0;
     padding: 10px;
     box-shadow: 0 5px 20px rgba(0, 60, 100, 0.18);
