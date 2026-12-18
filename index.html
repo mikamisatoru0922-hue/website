@@ -37,11 +37,22 @@
         <main>
             <section class="hero">
                 <div class="hero-decoration" aria-hidden="true">
-                    <img src="img/line-right.svg" class="line-right" alt="" />
-                    <img src="img/line-left.svg" class="line-left" alt="" />
-                    <img src="img/line-bottom.svg" class="line-bottom" alt="" />
-                    <img src="img/circle.svg" class="circle" alt="" />
-                    <img src="img/arch.svg" alt="" class="hero-arch" />
+                    <img src="img/line-cyan.svg" class="memphis-line line-01" alt="" />
+                    <img src="img/line-yellow.svg" class="memphis-line line-02" alt="" />
+                    <img src="img/line-white.svg" class="memphis-line line-03" alt="" />
+                    <img src="img/line-cyan.svg" class="memphis-line line-04" alt="" />
+                    <img src="img/line-yellow.svg" class="memphis-line line-05" alt="" />
+                    <img src="img/line-white.svg" class="memphis-line line-06" alt="" />
+                    <img src="img/line-yellow.svg" class="memphis-line line-07" alt="" />
+                    <img src="img/line-cyan.svg" class="memphis-line line-08" alt="" />
+                    <img src="img/line-white.svg" class="memphis-line line-09" alt="" />
+                    <img src="img/memphis-circle-ring.svg" class="memphis-shape memphis-ring" alt="" />
+                    <img src="img/memphis-circle-fill.svg" class="memphis-shape memphis-disc" alt="" />
+                    <img src="img/memphis-dots.svg" class="memphis-shape memphis-dots" alt="" />
+                    <picture>
+                        <source media="(min-width: 768px)" srcset="img/arch-pc.svg" />
+                        <img src="img/arch.svg" alt="" class="hero-arch" />
+                    </picture>
                 </div>
                 <img src="img/woman.webp" alt="" class="hero-woman" />
                 <h1 class="hero-catch">
@@ -67,10 +78,21 @@
                 </a>
             </section>
             <div class="hero-step">
-                <img src="img/step.svg" alt="Step To A New Career." />
+                <picture>
+                    <source media="(min-width: 768px)" srcset="img/step-pc.svg" />
+                    <img src="img/step.svg" alt="Step To A New Career." />
+                </picture>
             </div>
             <!-- 学校紹介 -->
             <section class="intro" id="about">
+                <div class="intro-decoration" aria-hidden="true">
+                    <img src="img/line-yellow.svg" class="intro-line il-01" alt="" />
+                    <img src="img/line-cyan.svg" class="intro-line il-02" alt="" />
+                    <img src="img/line-cyan.svg" class="intro-line il-03" alt="" />
+                    <img src="img/line-yellow.svg" class="intro-line il-04" alt="" />
+                    <span class="intro-circle"></span>
+                    <span class="intro-dots"></span>
+                </div>
                 <div class="intro-inner">
                     <div class="intro-heading">
                         <h2>
@@ -451,33 +473,70 @@
 </section>
         </main>
         <!-- フッター -->
+<!-- フッター -->
 <footer class="footer">
 
     <div class="footer-inner">
 
-        <a href="index.html" class="footer-logo">
-            <img src="img/logo.svg" alt="キャリアート株式会社">
-        </a>
+        <div class="footer-main">
 
-        <nav class="footer-nav" aria-label="フッターナビゲーション">
-            <ul>
-                <li><a href="#about">学校案内</a></li>
-                <li><a href="#course">コース紹介</a></li>
-                <li><a href="#flow">受講までの流れ</a></li>
-                <li><a href="#news">新着情報</a></li>
-                <li><a href="#access">アクセス</a></li>
-                <li><a href="contact.html">説明会・お問い合わせ</a></li>
-            </ul>
-        </nav>
+            <!-- 会社情報 -->
+            <div class="footer-company">
 
-        <p class="footer-copy">
-            <small>&copy; 2026 キャリアート株式会社</small>
-        </p>
+                <a href="index.html" class="footer-logo">
+                    <img src="img/logo.svg" alt="キャリアート株式会社">
+                </a>
+
+                <p class="footer-company-name">
+                    キャリアート株式会社
+                </p>
+
+                <address class="footer-address">
+                    〒060-0042<br>
+                    北海道札幌市中央区大通西8丁目2-39<br>
+                    北大通ビル4F
+                </address>
+
+                <a href="tel:0115968164" class="footer-tel">
+                    TEL 011-596-8164
+                </a>
+
+            </div>
+
+            <!-- メインナビゲーション -->
+            <nav class="footer-nav" aria-label="フッターナビゲーション">
+                <ul>
+                    <li><a href="#about">学校案内</a></li>
+                    <li><a href="#course">コース紹介</a></li>
+                    <li><a href="#flow">受講までの流れ</a></li>
+                    <li><a href="#news">新着情報</a></li>
+                    <li><a href="#access">アクセス</a></li>
+                    <li><a href="contact.html">説明会・お問い合わせ</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <!-- フッター下段 -->
+        <div class="footer-bottom">
+
+            <nav class="footer-sub-nav" aria-label="企業情報">
+                <ul>
+                    <li><a href="company.html">会社概要</a></li>
+                    <li><a href="sitemap.html">サイトマップ</a></li>
+                    <li><a href="privacy.html">プライバシーポリシー</a></li>
+                </ul>
+            </nav>
+
+            <p class="footer-copy">
+                <small>&copy; 2026 キャリアート株式会社</small>
+            </p>
+
+        </div>
 
     </div>
 
-</footer>
-<!-- 追従する説明会申込みボタン -->
+</footer><!-- 追従する説明会申込みボタン -->
 <aside class="briefing-card floating-briefing" aria-label="説明会申込み">
 
     <img src="img/briefing-woman.webp" class="briefing-woman" alt="">
