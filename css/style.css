@@ -1197,237 +1197,355 @@ ul {
     }
 }
 /* =====================
-   COURSE コース紹介
+   COURSE コース紹介（オレンジ・水色・紫）
 ===================== */
 
 .course {
+    --course-orange: #f68f6c;
+    --course-gold: #f2cc68;
+    --course-office: #20b3cc;
+    --course-web: #646fdb;
+    --course-purple-edge: #657fdf;
+    --course-yellow: #ffff00;
+
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding: 48vw 0 70px;
-    background-color: #10b9bc;
-    background-image: url(../img/course-bg.webp);
-    background-size: 108% auto;
-    background-position: center top;
-    background-repeat: no-repeat;
+    color: #fff;
 }
 
-/* 白いアーチ */
-.course-arch {
-    position: absolute;
-    top: -2px;
-    left: 0;
+/* セクション上下の二重アーチ */
+.course-curve {
     display: block;
     width: 100%;
-    height: auto;
-    transform: scaleY(-1);
     pointer-events: none;
 }
 
-.course-inner {
-    width: 88%;
-    max-width: 1200px;
-    margin: 0 auto;
+.course-curve-top,
+.course-curve-bottom {
+    height: clamp(42px, 17vw, 160px);
 }
 
-/* 見出し */
+.course-curve-top {
+    margin-bottom: -1px;
+}
+
+.course-arc-band { fill: var(--course-gold); }
+.course-arc-orange { fill: var(--course-orange); }
+
+.course-curve-bottom {
+    margin-top: -1px;
+}
+
+.course-end-band { fill: #657fdf63; }
+
+.course-end-edge {
+    fill: var(--course-web);
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.3));
+}
+
+/* 共通見出し：オレンジの色面 */
+.course-overview {
+    background-color: var(--course-orange);
+    padding: clamp(30px, 8vw, 72px) 0 clamp(35px, 10vw, 86px);
+}
+
 .course-title {
     position: relative;
-    width: 90%;
-    max-width: 450px;
+    display: grid;
+    justify-items: center;
     margin: 0 auto;
+    width: min(90%, 680px);
+    text-align: center;
 }
 
-/* COURSE 英字 */
 .course-title-en {
-    display: block;
-    width: 100%;
-    height: auto;
-    mix-blend-mode: overlay;
+    font-size: clamp(54px, 17vw, 126px);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: .025em;
+    color: rgb(255 255 255 / 16%);
 }
 
-/* コース紹介 日本語 */
 .course-title-jp {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 36%;
-    height: auto;
+    margin-top: -.62em;
+    position: relative;
+    font-size: clamp(24px, 6.6vw, 42px);
+    font-weight: 700;
+    line-height: 1.4;
 }
 
-/* PC版 */
-@media screen and (min-width: 768px) {
-    .course {
-        padding: 220px 0 100px;
-    }
-
-    .course-arch {
-        height: 110px;
-    }
-
-    .course-title {
-        max-width: 500px;
-    }
-}
 .course-text {
-    max-width: 650px;
-    margin: 24px auto 32px;
-    font-size: 14px;
-    line-height: 1.9;
+    max-width: 660px;
+    width: 70%;
+    margin: clamp(30px, 8vw, 48px) auto 0;
+    font-size: clamp(13px, 3.5vw, 18px);
+    line-height: 1.8;
     color: #fff;
 }
 
-.course-text span {
-    color: #ffff00;
-    font-weight: bold;
+.course-text strong {
+    color: var(--course-yellow);
 }
 
-@media screen and (min-width: 768px) {
-    .course-text {
-        font-size: 17px;
-        text-align: center;
-    }
+/* コース間の波線。下の色面から上向きに影を落とす */
+.course-wave {
+    position: relative;
+    height: clamp(24px, 6.5vw, 70px);
+    margin: -1px 0;
+    overflow: visible;
+    z-index: 1;
 }
-/* =====================
-   コース紹介カード
-===================== */
 
-.course-cards {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 24px;
-    max-width: 1050px;
+.course-wave-edge {
+    filter: drop-shadow(0 -4px 4px rgba(0, 0, 0, 0.3));
+}
+
+.course-wave-office {
+    background-color: var(--course-orange);
+}
+
+.course-wave-office .course-wave-edge {
+    fill: var(--course-office);
+}
+
+.course-wave-web {
+    background-color: var(--course-office);
+}
+
+.course-wave-web .course-wave-edge {
+    fill: var(--course-web);
+}
+
+/* コースごとの色面（角丸カードではない） */
+.course-panel {
+    padding: clamp(16px, 4vw, 40px) 0 clamp(48px, 12vw, 94px);
+}
+
+.course-panel--office {
+    --course-visual: url("../img/course-office-visual.webp");
+    --course-point-color: #169fbb;
+    --visual-x: 7%;
+    --visual-y: 20%;
+    background-color: var(--course-office);
+}
+
+.course-panel--web {
+    --course-visual: url("../img/course-web-visual.webp");
+    --course-point-color: #5b6bcf;
+    --visual-x: 4%;
+    --visual-y: 18%;
+    background-color: var(--course-web);
+}
+
+/* 人物・PC・周辺装飾の透過画像を1枚ずつ配置
+   Illustratorの画像書き出し範囲：各コースの見出し付近〜職業一覧の直前。
+   送付された画像の縦横比を維持し、テキストはHTMLで重ねる。 */
+.course-stage {
+    position: relative;
+    width: min(100%, 780px);
+    aspect-ratio: 1 / 1.16;
     margin: 0 auto;
 }
 
-.course-card {
-    display: flex;
-    flex-direction: column;
-    padding: 12px;
-    background-color: #fff;
-    border-radius: 10px;
-}
-
-.course-card-image {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 4px;
-}
-
-/* カード内テキスト */
-.course-card-body {
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-    padding: 16px 8px 8px;
-    color: #333;
-}
-
-.course-card-category {
-    margin: 0;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-.course-card-title {
-    margin: 4px 0 16px;
-    font-size: 20px;
-    line-height: 1.5;
-    color: #19afd0;
-}
-
-.course-card-body h4 {
-    margin: 12px 0 6px;
-    font-size: 15px;
-    color: #19afd0;
-}
-
-.course-card-body h4::before {
+.course-stage::before {
     content: "";
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    margin-right: 6px;
-    border-radius: 50%;
-    background-color: #19afd0;
+    position: absolute;
+    inset: 0;
+    background: var(--course-visual) center top / 100% auto no-repeat;
+    transform: translate(var(--visual-x, 0%), var(--visual-y, 0%));
+    pointer-events: none;
 }
 
-.course-card-body p {
-    margin: 0;
-    font-size: 13px;
-    line-height: 1.8;
+.course-copy {
+    position: relative;
+    z-index: 1;
+    padding: 4% 7% 0;
 }
 
-/* おすすめリスト */
-.course-card-body h5 {
-    align-self: flex-start;
-    margin: 20px 0 8px;
-    padding: 3px 8px;
-    font-size: 12px;
-    color: #159bb9;
-    background-color: #e4f6fa;
-}
-
-.course-card-body ul {
-    margin: 0 0 24px;
-    padding-left: 18px;
-    font-size: 13px;
-    line-height: 1.9;
-    list-style-type: disc;
-}
-
-/* コース詳細ボタン */
-.course-card-btn {
+.course-category {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 16px;
-    margin-top: auto;
-    padding: 10px 16px;
-    border-radius: 50px;
-    background: linear-gradient(90deg, #08c6d1, #219ee5);
-    color: #fff;
-    font-size: 14px;
-    font-weight: bold;
+    gap: 12px;
+    margin: 0 0 2px;
+    font-size: clamp(14px, 4vw, 23px);
+    color: rgb(255 255 255 / 78%);
+}
+
+.course-category::after {
+    content: "";
+    width: 55px;
+    height: 1px;
+    background-color: rgb(255 255 255 / 38%);
+}
+
+.course-name {
+    margin: 0 0 clamp(20px, 6vw, 34px);
+    font-size: clamp(22px, 6.5vw, 44px);
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--course-yellow);
+}
+
+.course-points {
+    display: grid;
+    justify-items: start;
+    gap: 7px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 clamp(16px, 4.5vw, 25px);
+}
+
+.course-points li {
+    padding: 3px 8px;
+    border-radius: 4px;
+    background-color: #fff;
+    color: var(--course-point-color);
+    font-size: clamp(12px, 3.4vw, 19px);
+    font-weight: 700;
+    line-height: 1.4;
+    max-width: 100%;
+}
+
+.course-description {
+    width: 60%;
+    max-width: 410px;
+    margin: 0;
+    font-size: clamp(12px, 3.35vw, 18px);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* 目指せる職業（2列） */
+.course-jobs {
+    width: min(84%, 640px);
+    margin: clamp(8px, 3vw, 24px) auto 0;
+    text-align: center;
+}
+
+.course-jobs h4 {
+    margin: 0 0 12px;
+    font-size: clamp(16px, 4.3vw, 23px);
+}
+
+.course-jobs ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.course-jobs li {
+    display: grid;
+    align-items: center;
+    min-height: 34px;
+    padding: 6px 3px;
+    border: 1px solid rgb(255 255 255 / 85%);
+    border-radius: 4px;
+    background-color: rgb(24 173 204 / 48%);
+    font-size: clamp(11px, 3vw, 16px);
+    font-weight: 700;
+    line-height: 1.45;
+}
+
+/* 黄色のコース詳細ボタン */
+.course-detail-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: min(69%, 380px);
+    margin: clamp(48px, 15vw, 84px) auto 0;
+    padding: 12px clamp(16px, 6vw, 38px);
+    border-radius: 999px;
+    background-color: var(--course-yellow);
+    color: #007da2;
+    font-size: clamp(15px, 4.4vw, 23px);
+    font-weight: 700;
+    line-height: 1.3;
     text-decoration: none;
 }
 
-.course-card-btn span {
+.course-detail-btn span {
     display: grid;
     place-items: center;
-    width: 24px;
-    height: 24px;
+    flex: 0 0 28px;
+    height: 28px;
     border-radius: 50%;
     background-color: #fff;
-    color: #219ee5;
-    font-size: 18px;
+    color: #19afd0;
+    font-size: 21px;
     line-height: 1;
-    padding-bottom: 3px;
-    box-sizing: border-box;
 }
 
-/* PC版 */
+.course-btn-rays {
+    position: absolute;
+    top: -36px;
+    left: -26px;
+    width: 47px;
+    height: 47px;
+    fill: none;
+    stroke: var(--course-yellow);
+    stroke-width: 3;
+    pointer-events: none;
+}
+
+/* 小さいスマホ：文章が折り返す分、人物・PCの位置をさらに下げる */
+@media screen and (max-width: 359px) {
+    .course-stage {
+        aspect-ratio: 1 / 1.3;
+    }
+
+    .course-panel--office {
+        --visual-y: 18%;
+    }
+
+    .course-panel--web {
+        --visual-y: 16%;
+    }
+}
+
+/* PC版：色面は全幅、コンテンツは中央で最大幅を制限 */
 @media screen and (min-width: 768px) {
-    .course-cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 30px;
+    .course-text {
+        text-align: center;
     }
 
-    .course-card {
-        padding: 16px;
+    .course-stage {
+        aspect-ratio: 1 / 1;
     }
 
-    .course-card-title {
-        font-size: 24px;
+    .course-panel--office {
+        --visual-y: 4%;
     }
 
-    .course-card-body p,
-    .course-card-body ul {
-        font-size: 15px;
+    .course-panel--web {
+        --visual-x: 3%;
+        --visual-y: 6%;
+    }
+
+    .course-copy {
+        padding-top: 5%;
+    }
+
+    .course-panel {
+        padding-top: 30px;
+    }
+
+    .course-jobs li {
+        min-height: 42px;
+    }
+
+    .course-detail-btn {
+        padding-top: 17px;
+        padding-bottom: 17px;
     }
 }
+
 /* =====================
    スクロール時のヘッダー
 ===================== */
@@ -2345,5 +2463,36 @@ ul {
 
     .floating-briefing.is-visible {
         transform: translateY(0);
+    }
+}
+
+.course-wave-office {
+    background: linear-gradient(
+        to bottom,
+        var(--course-orange) 85%,
+        var(--course-office) 85%
+    );
+}
+
+.course-wave-web {
+    background: linear-gradient(
+        to bottom,
+        var(--course-office) 85%,
+        var(--course-web) 85%
+    );
+}
+
+.course-wave {
+    margin: -2px 0;
+}
+/* REASONとCOURSEの間隔 */
+.reason {
+    padding-bottom: 200px;
+}
+
+/* PC版 */
+@media screen and (min-width: 768px) {
+    .reason {
+        padding-bottom: 120px;
     }
 }
