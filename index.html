@@ -157,124 +157,117 @@
                     </li>
                 </ul>
             </section>
-<!-- くわえた -->
- <img src="img/iii.webp" alt="">
-<!-- くわえた -->
-
-
-
-
-
-
-
             <!-- コース紹介 -->
             <section class="course" id="course">
-                <img src="img/arch.svg" class="course-arch" alt="" />
+                <!-- 黄色の帯とオレンジのアーチ -->
+                <svg class="course-curve course-curve-top" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+                    <path class="course-arc-band" d="M0 96 Q720 -76 1440 96 V180 H0 Z" />
+                    <path class="course-arc-orange" d="M0 180 Q720 4 1440 180 V180 H0 Z" />
+                </svg>
 
-                <div class="course-inner">
+                <div class="course-overview">
                     <h2 class="course-title">
-                        <img
-                            src="img/course-title-en.svg"
-                            class="course-title-en"
-                            alt=""
-                        />
-
-                        <img
-                            src="img/course-title-jp.svg"
-                            class="course-title-jp"
-                            alt="コース紹介"
-                        />
+                        <span class="course-title-en" aria-hidden="true">COURSE</span>
+                        <span class="course-title-jp">コース紹介</span>
                     </h2>
                     <p class="course-text">
-                        パソコンの基礎から、Webデザイン、AI活用まで。
-                        目的に合わせた2つのコースで、
-                        <span>これからの仕事に役立つスキル</span
-                        >を身につけます。
+                        パソコンの基礎から、Webデザイン・AIの活用まで。
+                        初めて学ぶ方も、新しい分野に挑戦したい方も、一歩ずつ。
+                        実践を通して、<strong>仕事につながる力</strong>を身につけます。
                     </p>
-                    <!-- コース紹介カード -->
-                    <div class="course-cards">
-                        <article class="course-card">
-                            <img
-                                class="course-card-image"
-                                src="img/course-office.webp"
-                                alt="オフィスソフト＆AI活用"
-                            />
-
-                            <div class="course-card-body">
-                                <p class="course-card-category">基礎科</p>
-
-                                <h3 class="course-card-title">
-                                    ビジネスパソコン基礎科
-                                </h3>
-
-                                <h4>ビジネスパソコン</h4>
-                                <p>
-                                    Word・Excel・PowerPointなど、
-                                    仕事に必要な基本操作を学びます。
-                                </p>
-
-                                <h4>AI活用</h4>
-                                <p>
-                                    AIを活用した情報整理や文章作成など、
-                                    業務の効率化につながるスキルを学びます。
-                                </p>
-
-                                <h5>こんな方におすすめ</h5>
-
-                                <ul>
-                                    <li>パソコンの基礎から学びたい方</li>
-                                    <li>事務職への就職を目指す方</li>
-                                    <li>AIを仕事に活用したい方</li>
-                                </ul>
-
-                                <a href="#" class="course-card-btn">
-                                    コース詳細を見る
-                                    <span aria-hidden="true">→</span>
-                                </a>
-                            </div>
-                        </article>
-                        <article class="course-card">
-                            <img
-                                class="course-card-image"
-                                src="img/course-web.webp"
-                                alt="WEBデザイン＆オフィス"
-                            />
-
-                            <div class="course-card-body">
-                                <p class="course-card-category">実践科</p>
-
-                                <h3 class="course-card-title">
-                                    WEBデザイン＆オフィス
-                                </h3>
-
-                                <h4>コーディング</h4>
-                                <p>
-                                    HTML・CSS・JavaScriptを使った
-                                    Webサイト制作のスキルを学びます。
-                                </p>
-
-                                <h4>グラフィック</h4>
-                                <p>
-                                    Illustrator・Photoshopを使い、
-                                    バナーやWebサイトのデザイン制作を学びます。
-                                </p>
-
-                                <h5>こんな方におすすめ</h5>
-
-                                <ul>
-                                    <li>Webデザインを学びたい方</li>
-                                    <li>クリエイティブな仕事を目指す方</li>
-                                    <li>デジタルスキルの幅を広げたい方</li>
-                                </ul>
-
-                                <a href="#" class="course-card-btn">
-                                    コース詳細を見る
-                                    <span aria-hidden="true">→</span>
-                                </a>
-                            </div>
-                        </article>
-                    </div>
                 </div>
+
+                <!-- オレンジ → 水色 -->
+                <svg class="course-curve course-wave course-wave-office" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+                    <path class="course-wave-edge" d="M1440 42 C1190 0 1000 0 720 42 S240 90 0 42 V90 H1440 Z" />
+                </svg>
+
+                <!-- 基礎科 -->
+                <article class="course-panel course-panel--office">
+                    <div class="course-stage">
+                        <!-- 人物・PC・装飾は course-office-visual.webp -->
+                        <div class="course-copy">
+                            <p class="course-category">基礎科</p>
+                            <h3 class="course-name">ビジネスパソコン科</h3>
+                            <ul class="course-points">
+                                <li>パソコン初心者も安心</li>
+                                <li>仕事に役立つオフィスソフト！</li>
+                            </ul>
+                            <p class="course-description">
+                                パソコンの基本操作から Word・Excel・PowerPoint、ビジネスマナーまで、
+                                仕事に必要な基礎を学びます。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="course-jobs">
+                        <h4>目指せる職業</h4>
+                        <ul>
+                            <li>一般事務</li>
+                            <li>営業事務</li>
+                            <li>データ入力</li>
+                            <li>受付事務</li>
+                        </ul>
+                    </div>
+
+                    <!-- 詳細ページのURLは後から設定 -->
+                    <a href="#" class="course-detail-btn">
+                        <svg class="course-btn-rays" viewBox="0 0 54 54" aria-hidden="true">
+                            <path d="M47 2 V24 M17 8 L33 25 M2 42 L24 46" />
+                        </svg>
+                        コース詳細を見る
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+                <!-- 水色 → 紫色 -->
+                <svg class="course-curve course-wave course-wave-web" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+                    <path class="course-wave-edge" d="M1440 48 C1170 85 955 70 720 28 S260 0 0 48 V90 H1440 Z" />
+                </svg>
+
+                <!-- 実践科 -->
+                <article class="course-panel course-panel--web">
+                    <div class="course-stage">
+                        <!-- 人物・PC・装飾は course-web-visual.webp -->
+                        <div class="course-copy">
+                            <p class="course-category">実践科</p>
+                            <h3 class="course-name">WEB デザイン科</h3>
+                            <ul class="course-points">
+                                <li>ホームページ作成の技術</li>
+                                <li>グラフィックデザインの基礎！</li>
+                            </ul>
+                            <p class="course-description">
+                                HTML・CSS・JavaScript や Illustrator・Photoshop を学び、
+                                Webサイトやバナーの制作スキルを身につけます。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="course-jobs">
+                        <h4>目指せる職業</h4>
+                        <ul>
+                            <li>WEBデザイナー</li>
+                            <li>グラフィックデザイナー</li>
+                            <li>レタッチャー</li>
+                            <li>WEBコーダー</li>
+                        </ul>
+                    </div>
+
+                    <!-- 詳細ページのURLは後から設定 -->
+                    <a href="#" class="course-detail-btn">
+                        <svg class="course-btn-rays" viewBox="0 0 54 54" aria-hidden="true">
+                            <path d="M47 2 V24 M17 8 L33 25 M2 42 L24 46" />
+                        </svg>
+                        コース詳細を見る
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </article>
+
+                <!-- 紫色の二重アーチ -->
+                <svg class="course-curve course-curve-bottom" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+                    <path class="course-end-band" d="M0 0 H1440 V70 Q720 274 0 70 Z" />
+                    <path class="course-end-edge" d="M0 0 H1440 V10 Q720 214 0 10 Z" />
+                </svg>
             </section>
             <!-- 受講までの流れ -->
             <section class="flow" id="flow">
