@@ -472,17 +472,6 @@ ul {
 }
 
 /* ==============================
-   アーチの英字
-============================== */
-
-.hero-step {
-    position: relative;
-    width: 86%;
-    margin: -7vw auto 0;
-    z-index: 3;
-}
-
-/* ==============================
    募集バッジ
 ============================== */
 
@@ -866,14 +855,7 @@ ul {
         width: 100%;
     }
 
-    /* アーチに合わせたPC専用英字 */
-    .hero-step {
-        width: 56%;
-        max-width: 1120px;
-        margin: -6vw auto 0;
-    }
-
-    /* 募集バッジを右下へ */
+/* 募集バッジを右下へ */
     .hero-badge {
         top: auto;
         right: 6%;
@@ -886,218 +868,12 @@ ul {
     }
 }
 /* =====================
-   学校紹介
-===================== */
-
-.intro {
-    background-color: #fff;
-    padding: 56px 0 36px;
-}
-
-.intro-inner {
-    width: 88%;
-    max-width: 900px;
-    margin: 0 auto;
-}
-
-.intro-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-}
-
-.intro-heading h2 {
-    position: relative;
-    padding-left: 14px;
-    margin: 0;
-    font-size: clamp(16px, 4.8vw, 23px);
-    line-height: 1.6;
-    color: #17b2d1;
-}
-
-/* 見出し左のグラデーション線 */
-.intro-heading h2::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 5px;
-    height: 100%;
-    background: linear-gradient(#b29aef, #20c5df);
-}
-
-/* ノートパソコンの装飾 */
-.intro-laptop {
-    width: 30%;
-    max-width: 200px;
-    height: auto;
-    flex-shrink: 0;
-}
-
-/* 説明文 */
-.intro-text {
-    margin: 20px 0 0;
-    font-size: 14px;
-    line-height: 1.9;
-    color: #333;
-}
-
-.intro-text span {
-    color: #17b2d1;
-    font-weight: bold;
-}
-
-/* 学校紹介のメンフィス装飾 */
-.intro {
-    position: relative;
-}
-
-.intro-inner {
-    position: relative;
-    z-index: 1;
-}
-
-.intro-decoration {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    pointer-events: none;
-}
-
-.intro-line {
-    position: absolute;
-    height: 8px;
-    object-fit: fill;
-    border-radius: 100px;
-    transform: rotate(-45deg);
-    opacity: 0.65;
-}
-
-/* スマホ：斜線だけを両端に配置 */
-.il-01 {
-    top: 12%;
-    left: -35px;
-    width: 65px;
-}
-
-.il-03 {
-    bottom: 7%;
-    right: -30px;
-    width: 65px;
-}
-
-.il-02,
-.il-04,
-.intro-circle,
-.intro-dots {
-    display: none;
-}
-
-/* PC版：左に見出し・本文、右にパソコン画像 */
-@media screen and (min-width: 768px) {
-    .intro {
-        padding: 100px 0 60px;
-    }
-
-    .intro-inner {
-        max-width: 760px;
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) 34%;
-        column-gap: 36px;
-        row-gap: 20px;
-        align-items: center;
-    }
-
-    .intro-heading {
-        display: contents;
-    }
-
-    .intro-heading h2 {
-        font-size: clamp(25px, 3.2vw, 36px);
-        padding-left: 24px;
-        grid-column: 1;
-        grid-row: 1;
-    }
-
-    .intro-text {
-        font-size: 17px;
-        grid-column: 1;
-        grid-row: 2;
-        margin: 0;
-    }
-
-    .intro-laptop {
-        grid-column: 2;
-        grid-row: 1 / 3;
-        width: 100%;
-        max-width: none;
-    }
-}
-
-/* PC版：広い画面では左右にメンフィスを追加 */
-@media screen and (min-width: 1100px) {
-    .intro-line {
-        height: 14px;
-    }
-
-    .il-01 {
-        top: 20%;
-        left: -35px;
-        width: 150px;
-    }
-
-    .il-02 {
-        display: block;
-        top: 55%;
-        left: -45px;
-        width: 130px;
-    }
-
-    .il-03 {
-        bottom: 12%;
-        right: 9%;
-        width: 150px;
-    }
-
-    .il-04 {
-        display: block;
-        bottom: 35%;
-        right: -30px;
-        width: 210px;
-    }
-
-    .intro-circle {
-        display: block;
-        position: absolute;
-        top: 40%;
-        left: max(4%, calc((100% - 760px) / 2 - 180px));
-        width: 100px;
-        aspect-ratio: 1;
-        border-radius: 50%;
-        background-color: #20bfd5;
-        opacity: 0.3;
-    }
-
-    .intro-dots {
-        display: block;
-        position: absolute;
-        top: 58%;
-        left: max(8%, calc((100% - 760px) / 2 - 90px));
-        width: 64px;
-        height: 44px;
-        background-image: radial-gradient(#17b2d1 2px, transparent 2px);
-        background-size: 8px 8px;
-    }
-}
-
-/* =====================
    REASON
 ===================== */
 
 .reason {
     background-color: #fff;
-    padding: 40px 0 50px;
+    padding: 40px 0 90px;
 }
 
 .reason-inner {
@@ -1135,7 +911,7 @@ ul {
 /* PC版 */
 @media screen and (min-width: 768px) {
     .reason {
-        padding: 70px 0 80px;
+        padding: 70px 0 120px;
     }
 
     .reason-text {
@@ -1196,356 +972,6 @@ ul {
         flex-basis: calc(25% - 15px);
     }
 }
-/* =====================
-   COURSE コース紹介（オレンジ・水色・紫）
-===================== */
-
-.course {
-    --course-orange: #f68f6c;
-    --course-gold: #f2cc68;
-    --course-office: #20b3cc;
-    --course-web: #646fdb;
-    --course-purple-edge: #657fdf;
-    --course-yellow: #ffff00;
-
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    color: #fff;
-}
-
-/* セクション上下の二重アーチ */
-.course-curve {
-    display: block;
-    width: 100%;
-    pointer-events: none;
-}
-
-.course-curve-top,
-.course-curve-bottom {
-    height: clamp(42px, 17vw, 160px);
-}
-
-.course-curve-top {
-    margin-bottom: -1px;
-}
-
-.course-arc-band { fill: var(--course-gold); }
-.course-arc-orange { fill: var(--course-orange); }
-
-.course-curve-bottom {
-    margin-top: -1px;
-}
-
-.course-end-band { fill: #657fdf63; }
-
-.course-end-edge {
-    fill: var(--course-web);
-    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.3));
-}
-
-/* 共通見出し：オレンジの色面 */
-.course-overview {
-    background-color: var(--course-orange);
-    padding: clamp(30px, 8vw, 72px) 0 clamp(35px, 10vw, 86px);
-}
-
-.course-title {
-    position: relative;
-    display: grid;
-    justify-items: center;
-    margin: 0 auto;
-    width: min(90%, 680px);
-    text-align: center;
-}
-
-.course-title-en {
-    font-size: clamp(54px, 17vw, 126px);
-    font-family: Georgia, "Times New Roman", serif;
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: .025em;
-    color: rgb(255 255 255 / 16%);
-}
-
-.course-title-jp {
-    margin-top: -.62em;
-    position: relative;
-    font-size: clamp(24px, 6.6vw, 42px);
-    font-weight: 700;
-    line-height: 1.4;
-}
-
-.course-text {
-    max-width: 660px;
-    width: 70%;
-    margin: clamp(30px, 8vw, 48px) auto 0;
-    font-size: clamp(13px, 3.5vw, 18px);
-    line-height: 1.8;
-    color: #fff;
-}
-
-.course-text strong {
-    color: var(--course-yellow);
-}
-
-/* コース間の波線。下の色面から上向きに影を落とす */
-.course-wave {
-    position: relative;
-    height: clamp(24px, 6.5vw, 70px);
-    margin: -1px 0;
-    overflow: visible;
-    z-index: 1;
-}
-
-.course-wave-edge {
-    filter: drop-shadow(0 -4px 4px rgba(0, 0, 0, 0.3));
-}
-
-.course-wave-office {
-    background-color: var(--course-orange);
-}
-
-.course-wave-office .course-wave-edge {
-    fill: var(--course-office);
-}
-
-.course-wave-web {
-    background-color: var(--course-office);
-}
-
-.course-wave-web .course-wave-edge {
-    fill: var(--course-web);
-}
-
-/* コースごとの色面（角丸カードではない） */
-.course-panel {
-    padding: clamp(16px, 4vw, 40px) 0 clamp(48px, 12vw, 94px);
-}
-
-.course-panel--office {
-    --course-visual: url("../img/course-office-visual.webp");
-    --course-point-color: #169fbb;
-    --visual-x: 7%;
-    --visual-y: 20%;
-    background-color: var(--course-office);
-}
-
-.course-panel--web {
-    --course-visual: url("../img/course-web-visual.webp");
-    --course-point-color: #5b6bcf;
-    --visual-x: 4%;
-    --visual-y: 18%;
-    background-color: var(--course-web);
-}
-
-/* 人物・PC・周辺装飾の透過画像を1枚ずつ配置
-   Illustratorの画像書き出し範囲：各コースの見出し付近〜職業一覧の直前。
-   送付された画像の縦横比を維持し、テキストはHTMLで重ねる。 */
-.course-stage {
-    position: relative;
-    width: min(100%, 780px);
-    aspect-ratio: 1 / 1.16;
-    margin: 0 auto;
-}
-
-.course-stage::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: var(--course-visual) center top / 100% auto no-repeat;
-    transform: translate(var(--visual-x, 0%), var(--visual-y, 0%));
-    pointer-events: none;
-}
-
-.course-copy {
-    position: relative;
-    z-index: 1;
-    padding: 4% 7% 0;
-}
-
-.course-category {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 2px;
-    font-size: clamp(14px, 4vw, 23px);
-    color: rgb(255 255 255 / 78%);
-}
-
-.course-category::after {
-    content: "";
-    width: 55px;
-    height: 1px;
-    background-color: rgb(255 255 255 / 38%);
-}
-
-.course-name {
-    margin: 0 0 clamp(20px, 6vw, 34px);
-    font-size: clamp(22px, 6.5vw, 44px);
-    font-weight: 700;
-    line-height: 1.35;
-    color: var(--course-yellow);
-}
-
-.course-points {
-    display: grid;
-    justify-items: start;
-    gap: 7px;
-    list-style: none;
-    padding: 0;
-    margin: 0 0 clamp(16px, 4.5vw, 25px);
-}
-
-.course-points li {
-    padding: 3px 8px;
-    border-radius: 4px;
-    background-color: #fff;
-    color: var(--course-point-color);
-    font-size: clamp(12px, 3.4vw, 19px);
-    font-weight: 700;
-    line-height: 1.4;
-    max-width: 100%;
-}
-
-.course-description {
-    width: 60%;
-    max-width: 410px;
-    margin: 0;
-    font-size: clamp(12px, 3.35vw, 18px);
-    line-height: 1.7;
-    overflow-wrap: anywhere;
-}
-
-/* 目指せる職業（2列） */
-.course-jobs {
-    width: min(84%, 640px);
-    margin: clamp(8px, 3vw, 24px) auto 0;
-    text-align: center;
-}
-
-.course-jobs h4 {
-    margin: 0 0 12px;
-    font-size: clamp(16px, 4.3vw, 23px);
-}
-
-.course-jobs ul {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px 10px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.course-jobs li {
-    display: grid;
-    align-items: center;
-    min-height: 34px;
-    padding: 6px 3px;
-    border: 1px solid rgb(255 255 255 / 85%);
-    border-radius: 4px;
-    background-color: rgb(24 173 204 / 48%);
-    font-size: clamp(11px, 3vw, 16px);
-    font-weight: 700;
-    line-height: 1.45;
-}
-
-/* 黄色のコース詳細ボタン */
-.course-detail-btn {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    width: min(69%, 380px);
-    margin: clamp(48px, 15vw, 84px) auto 0;
-    padding: 12px clamp(16px, 6vw, 38px);
-    border-radius: 999px;
-    background-color: var(--course-yellow);
-    color: #007da2;
-    font-size: clamp(15px, 4.4vw, 23px);
-    font-weight: 700;
-    line-height: 1.3;
-    text-decoration: none;
-}
-
-.course-detail-btn span {
-    display: grid;
-    place-items: center;
-    flex: 0 0 28px;
-    height: 28px;
-    border-radius: 50%;
-    background-color: #fff;
-    color: #19afd0;
-    font-size: 21px;
-    line-height: 1;
-}
-
-.course-btn-rays {
-    position: absolute;
-    top: -36px;
-    left: -26px;
-    width: 47px;
-    height: 47px;
-    fill: none;
-    stroke: var(--course-yellow);
-    stroke-width: 3;
-    pointer-events: none;
-}
-
-/* 小さいスマホ：文章が折り返す分、人物・PCの位置をさらに下げる */
-@media screen and (max-width: 359px) {
-    .course-stage {
-        aspect-ratio: 1 / 1.3;
-    }
-
-    .course-panel--office {
-        --visual-y: 18%;
-    }
-
-    .course-panel--web {
-        --visual-y: 16%;
-    }
-}
-
-/* PC版：色面は全幅、コンテンツは中央で最大幅を制限 */
-@media screen and (min-width: 768px) {
-    .course-text {
-        text-align: center;
-    }
-
-    .course-stage {
-        aspect-ratio: 1 / 1;
-    }
-
-    .course-panel--office {
-        --visual-y: 4%;
-    }
-
-    .course-panel--web {
-        --visual-x: 3%;
-        --visual-y: 6%;
-    }
-
-    .course-copy {
-        padding-top: 5%;
-    }
-
-    .course-panel {
-        padding-top: 30px;
-    }
-
-    .course-jobs li {
-        min-height: 42px;
-    }
-
-    .course-detail-btn {
-        padding-top: 17px;
-        padding-bottom: 17px;
-    }
-}
-
 /* =====================
    スクロール時のヘッダー
 ===================== */
@@ -2466,33 +1892,530 @@ ul {
     }
 }
 
-.course-wave-office {
-    background: linear-gradient(
-        to bottom,
-        var(--course-orange) 85%,
-        var(--course-office) 85%
-    );
+/* ==========================================================
+   2026-12-24 カンプ改訂版
+   ABOUT / COURSE / COMPANY GUIDE / LESSON
+========================================================== */
+:root {
+    --site-cyan: #19b5d0;
+    --site-blue: #009ccc;
+    --site-navy: #25364a;
+    --course-office: #18afd0;
+    --course-web: #6173df;
+    --guide-coral: #f77f69;
+    --course-yellow: #ffff00;
 }
+html { scroll-behavior: smooth; }
+body { color: var(--site-navy); overflow-x: clip; }
+main { overflow: clip; }
 
-.course-wave-web {
-    background: linear-gradient(
-        to bottom,
-        var(--course-office) 85%,
-        var(--course-web) 85%
-    );
-}
-
-.course-wave {
-    margin: -2px 0;
-}
-/* REASONとCOURSEの間隔 */
-.reason {
-    padding-bottom: 200px;
-}
-
-/* PC版 */
-@media screen and (min-width: 768px) {
-    .reason {
-        padding-bottom: 120px;
+/* カンプのスマホヒーローは写真をすっきり見せる */
+@media (max-width: 767px) {
+    .hero-decoration .memphis-line,
+    .hero-decoration .memphis-shape { display: none; }
+    .hero-arch { top: auto; bottom: 0; }
+    .hero-woman {
+        -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
     }
+}
+
+/* ABOUT */
+.intro { padding: clamp(40px, 10vw, 80px) 0 0; background: #fff; }
+.intro-inner {
+    position: relative;
+    width: min(100%, 1000px);
+    margin: 0 auto;
+}
+.intro-catch {
+    width: fit-content;
+    max-width: 86%;
+    margin: 0 auto;
+    font-size: clamp(25px, 7vw, 36px);
+    font-weight: 800;
+    line-height: 1.6;
+    letter-spacing: .025em;
+    color: var(--site-cyan);
+}
+.intro-text {
+    width: min(66%, 600px);
+    margin: 26px auto 0;
+    font-size: clamp(14px, 3.55vw, 17px);
+    font-weight: 600;
+    line-height: 2.05;
+    text-align: left;
+    color: var(--site-navy);
+}
+.intro-text strong { color: #009dc9; }
+.intro-art {
+    position: relative;
+    width: 100%;
+    height: clamp(130px, 34vw, 190px);
+    margin: 16px auto 8px;
+    pointer-events: none;
+}
+.intro-device {
+    position: absolute;
+    right: 13%;
+    top: 3%;
+    width: clamp(100px, 29%, 180px);
+}
+.intro-laptop { width: 100%; height: auto; }
+.intro-rays {
+    position: absolute;
+    width: 10px;
+    height: 38px;
+    left: 83%;
+    top: 3%;
+    background: var(--guide-coral);
+    transform: rotate(24deg);
+}
+.intro-rays::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 32px;
+    background: inherit;
+    left: 15px;
+    top: 5px;
+    transform: rotate(33deg);
+}
+.intro-circle {
+    position: absolute;
+    left: 10%;
+    top: 33%;
+    width: clamp(50px, 14vw, 82px);
+    aspect-ratio: 1;
+    background: #ffff00;
+    opacity: .4;
+    border-radius: 50%;
+}
+.intro-dots {
+    position: absolute;
+    left: 3%;
+    top: 44%;
+    width: 64px;
+    height: 38px;
+    background: radial-gradient(circle, #25bfd4 3px, transparent 3.5px) 0 0 / 13px 13px;
+}
+
+/* REASON */
+.reason { padding: 30px 0 clamp(76px, 16vw, 120px); }
+.reason-inner { width: min(82%, 900px); }
+.reason-title { width: min(100%, 420px); }
+.reason-text { width: min(88%, 700px); margin: 24px auto 0; }
+.reason-slider { margin-top: clamp(32px, 9vw, 55px); gap: clamp(12px, 6vw, 26px); }
+.reason-slider li { flex-basis: 70%; }
+.reason-slider img { aspect-ratio: 372 / 506; object-fit: fill; }
+
+/* COURSE・LESSON 共通の見出し */
+.section-heading {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    margin: 0 auto;
+    white-space: nowrap;
+    line-height: 1;
+    padding-bottom: 11px;
+}
+.section-en {
+    color: #dff3f7;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(60px, 17.7vw, 100px);
+    font-weight: 400;
+    letter-spacing: -.035em;
+}
+.section-jp {
+    margin-top: -.78em;
+    font-size: clamp(23px, 5.6vw, 32px);
+    font-weight: 800;
+    letter-spacing: .025em;
+    color: #009dc8;
+    line-height: 1.3;
+    z-index: 1;
+}
+
+/* COURSE: カードではなくページ全幅の色面と波線 */
+.course { background: #fff; overflow: hidden; }
+.course-overview { padding: 0 0 clamp(12px, 3vw, 28px); }
+.course-text {
+    width: min(66%, 700px);
+    margin: 30px auto 0;
+    color: #333;
+    font-size: clamp(14px, 3.42vw, 17px);
+    line-height: 1.75;
+    font-weight: 500;
+}
+.course-curve, .guide-wave { width: 100%; height: clamp(27px, 6vw, 70px); display: block; margin: 0; }
+.course-wave-office { background: #fff; }
+.course-wave-office path { fill: var(--course-office); }
+.course-wave-web { background: var(--course-office); }
+.course-wave-web path { fill: var(--course-web); }
+.course-panel {
+    color: #fff;
+    position: relative;
+    padding: 30px 0 clamp(72px, 14vw, 110px);
+    margin-top: -1px;
+    overflow: hidden;
+}
+.course-panel--office { background: var(--course-office); --point-color: #009dd0; }
+.course-panel--web { background: var(--course-web); --point-color: #6173df; }
+.course-panel-inner { width: min(100%, 600px); margin: 0 auto; position: relative; }
+.course-stage { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0,1fr); grid-template-rows: auto; }
+.course-copy, .course-visual { grid-column: 1; grid-row: 1; }
+.course-copy { align-self: start; padding: 0 6.5%; }
+.course-visual {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-top: 100px;
+    z-index: 1;
+    pointer-events: none;
+    align-self: end;
+}
+.course-panel--web .course-visual { margin-top: 46px; }
+.course-category {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 3px;
+    font-size: clamp(15px, 4vw, 19px);
+    color: #d2e8ff;
+}
+.course-category::after { content: ""; width: 55px; height: 1px; background: #ffffff55; }
+.course-name {
+    position: relative;
+    z-index: 2;
+    margin: 0 0 17px;
+    font-size: clamp(22px, 6.2vw, 35px);
+    font-weight: 800;
+    color: var(--course-yellow);
+    line-height: 1.25;
+    white-space: nowrap;
+}
+.course-points {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    gap: 7px;
+    justify-items: start;
+    margin: 0 0 17px;
+}
+.course-points li {
+    padding: 3px 9px;
+    border-radius: 4px;
+    background: #fff;
+    color: var(--point-color);
+    font-size: clamp(11px, 3.05vw, 16px);
+    font-weight: 700;
+    line-height: 1.35;
+}
+.course-description {
+    position: relative;
+    z-index: 2;
+    width: 66%;
+    margin: 0;
+    font-size: clamp(12px, 3.2vw, 17px);
+    line-height: 1.58;
+    overflow-wrap: anywhere;
+}
+/* 基礎科：白い背景は人物より後ろ、文字より前には出さない */
+.course-panel--office .course-info { position: relative; padding: 13px 0 30px; }
+.course-panel--office .course-info::before {
+    content: "";
+    position: absolute;
+    left: -7.5%;
+    top: 0;
+    width: 104%;
+    height: 100%;
+    z-index: 0;
+    border-radius: 0 56px 0 0;
+    background: #fff;
+}
+.course-panel--office .course-points li { color: #fff; background: #009dca; }
+.course-panel--office .course-description { color: #237a93; width: 61%; }
+.course-qualification {
+    position: relative;
+    z-index: 2;
+    width: fit-content;
+    max-width: 70%;
+    margin: 14px 0 0;
+    color: #202020;
+    font-size: clamp(11px, 3.45vw, 17px);
+    font-weight: 700;
+    text-decoration: underline wavy #f4d600;
+    text-underline-offset: 5px;
+}
+.course-jobs { width: 82%; margin: 5px auto 0; text-align: center; }
+.course-jobs h4 { margin: 0 0 12px; font-size: clamp(15px,4vw,19px); }
+.course-jobs ul { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px 10px; }
+.course-jobs li {
+    display: grid;
+    place-items: center;
+    min-height: 33px;
+    border: 1px solid #ffffffa6;
+    border-radius: 5px;
+    padding: 6px 3px;
+    font-weight: 700;
+    font-size: clamp(11px, 3.05vw, 15px);
+    text-align: center;
+    background: #176f82a8;
+    line-height: 1.35;
+}
+.course-panel--web .course-jobs li { background: #18acd0c9; }
+.course-detail-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(20px, 7vw, 40px);
+    width: min(68%, 350px);
+    min-height: 52px;
+    margin: 52px auto 0;
+    padding: 12px 17px;
+    background: var(--course-yellow);
+    color: #0084b1;
+    border-radius: 100px;
+    font-weight: 800;
+    font-size: clamp(15px, 4.1vw, 20px);
+    text-align: center;
+    white-space: nowrap;
+    transition: transform .25s, box-shadow .25s;
+}
+.course-detail-btn:hover, .guide-btn:hover { transform: translateY(-3px); box-shadow: 0 5px 14px #0002; }
+.course-detail-btn span, .guide-btn span {
+    display: grid;
+    place-items: center;
+    flex: 0 0 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #fff;
+    color: #17afd0;
+    font-size: 21px;
+    line-height: 1;
+    font-weight: 800;
+}
+.course-btn-rays {
+    position: absolute;
+    top: -28px; left: -30px;
+    width: 45px; height: 45px;
+    fill: none; stroke: var(--course-yellow); stroke-width: 3;
+    stroke-linecap: round;
+    pointer-events: none;
+}
+.course-panel--office::after {
+    content: "";
+    position: absolute;
+    right: 8%; bottom: 18px;
+    width: 40px; height: 40px;
+    background-color: #defcff;
+    clip-path: polygon(0 0, 100% 0, 50% 100%, 0 0, 5% 3%, 50% 94%, 95% 3%, 5% 3%);
+    transform: rotate(-31deg);
+    opacity: .65;
+}
+
+/* COMPANY GUIDE: コーラル色のグリッドと白い案内パネル */
+.company-guide {
+    margin-top: -1px;
+    background-color: var(--guide-coral);
+    background-image: linear-gradient(#ffffff24 1px, transparent 1px),linear-gradient(90deg,#ffffff24 1px,transparent 1px);
+    background-size: 22px 22px;
+    color: #fff;
+    padding-bottom: calc(clamp(56px, 14vw, 100px) + 24px);
+}
+.guide-wave { background: var(--course-web); }
+.guide-wave path { fill: var(--guide-coral); }
+.guide-inner { width: min(80%, 860px); margin: 0 auto; padding-top: 31px; }
+.guide-title {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto 14px;
+    text-align: center;
+    font-size: clamp(16px,4.1vw,24px);
+    letter-spacing: .025em;
+    line-height: 1.55;
+    font-weight: 800;
+}
+.guide-title::before, .guide-title::after {
+    content: ""; position: absolute; height: 32px; width: 2px;
+    background: #ffe600; bottom: 5px;
+}
+.guide-title::before { left: -12px; transform: rotate(-40deg); }
+.guide-title::after { right: -12px; transform: rotate(40deg); }
+.guide-box { background: #fff; border-radius: 15px; padding: 22px clamp(16px, 6vw, 30px) 29px; color: #333; display: grid; gap: 26px; }
+.guide-item { position: relative; text-align: center; }
+.guide-note { position: relative; z-index: 1; width: fit-content; margin: 0 auto -5px; background: #e2e3e3; padding: 4px 13px; border-radius: 5px; font-size: 11px; font-weight: 600; }
+.guide-sub { font-size: 11px; margin: 0 0 4px; }
+.guide-copy { font-size: clamp(16px, 4.25vw, 21px); margin: 0 0 12px; color: #007fba; font-weight: 800; }
+.guide-btn {
+    display: flex; justify-content: center; align-items: center; gap: 12px;
+    min-height: 52px; border-radius: 999px; padding: 10px 12px;
+    color: #fff; font-weight: 800; font-size: clamp(14px, 3.85vw, 18px);
+    transition: transform .25s, box-shadow .25s;
+}
+.guide-btn-contact { background: #19b5d0; }
+.guide-btn-company { background: #514640; }
+.guide-btn-company span { color: #514640; }
+
+/* LESSON: 桝目の白い背景と3つのステップ */
+.lesson {
+    position: relative;
+    margin-top: -24px;
+    padding: 46px 0 36px;
+    border-radius: 24px 24px 0 0;
+    background-color: #fff;
+    background-image: linear-gradient(#d8d8d840 1px, transparent 1px),linear-gradient(90deg,#d8d8d840 1px,transparent 1px);
+    background-size: 42px 42px;
+    box-shadow: 0 -1px 0 #0004;
+}
+.lesson-inner { width: min(90%, 1140px); margin: 0 auto; }
+.lesson-catch { position: relative; width: fit-content; margin: 8px auto 12px; color: #111; font-size: clamp(15px, 4vw, 22px); font-weight: 800; text-align: center; }
+.lesson-catch strong { color: #0087c0; }
+.lesson-catch::before,.lesson-catch::after { content: ""; position: absolute; bottom: 3px; width: 16px; height: 19px; background: linear-gradient(65deg,transparent 45%, #e8cc00 46% 54%,transparent 55%) center / 8px 100% no-repeat; }
+.lesson-catch::before { left: -20px; transform: rotate(-18deg); }
+.lesson-catch::after { right: -20px; transform: scaleX(-1) rotate(-18deg); }
+.lesson-intro { margin: 0 auto; text-align: center; font-size: clamp(13px, 3.4vw, 16px); line-height: 1.9; color: #333; font-weight: 500; }
+.lesson-list { list-style: none; padding: 0; margin: 26px auto 0; display: grid; gap: 33px; }
+.lesson-step { min-width: 0; display: flex; flex-direction: column; }
+.lesson-step-title {
+    display: flex; align-items: baseline; gap: 16px; margin: 0 0 18px; padding-left: 5px;
+    color: #111; font-size: clamp(16px,4.5vw,21px); line-height: 1.35; font-weight: 800;
+}
+.lesson-step-title span { display: inline-flex; align-items: baseline; gap: 3px; font-size: 12px; color: #111; flex-shrink: 0; }
+.lesson-step-title b { font-size: 27px; line-height: 1; }
+.lesson-card { position: relative; display: flex; flex-direction: column; flex: 1; min-width: 0; background: var(--site-cyan); border-radius: 5px; color: #fff; padding: 12px 5% 24px; }
+.lesson-card::before { content: ""; position: absolute; bottom: 100%; left: 24px; width: 24px; height: 19px; background: var(--site-cyan); clip-path: polygon(50% 0,100% 100%,0 100%); }
+.lesson-photo { border-radius: 5px; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.lesson-label { margin: 10px 0 2px; font-family: Georgia, serif; font-size: 11px; letter-spacing: .15em; }
+.lesson-card h4 { margin: 0 0 20px; font-size: clamp(16px,4.45vw,21px); color: #fff; font-weight: 800; line-height: 1.5; }
+.lesson-card h4 strong { color: #faff00; text-decoration: underline wavy #bdfaff; text-underline-offset: 6px; }
+.lesson-description { margin: 0; color: #fff; font-size: clamp(13px,3.4vw,15px); line-height: 1.85; }
+.lesson-image-note { margin: 15px 0 0; text-align: right; font-size: 11px; color: #4d6870; }
+
+/* タブレット */
+@media (min-width: 768px) {
+    .intro-inner {
+        width: min(83%, 950px);
+        display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0, .8fr);
+        align-items: center; gap: 20px 50px;
+        padding: 10px 0 45px;
+    }
+    .intro-catch, .intro-text { width: 100%; max-width: none; margin: 0; grid-column: 1; }
+    .intro-catch { font-size: clamp(29px, 3.5vw, 42px); }
+    .intro-art { grid-column: 2; grid-row: 1 / 3; height: 240px; margin: 0; }
+    .intro-device { width: min(76%, 245px); right: 2%; top: 0; }
+    .intro-circle { width: 80px; left: -6%; top: 63%; }
+    .intro-dots { left: -12%; top: 75%; }
+    .reason-text { text-align: center; font-size: 16px; margin-top: 30px; }
+    .reason-slider { gap: 20px; }
+    .reason-slider li { flex-basis: 42%; }
+    .course-text { text-align: center; margin-top: 28px; }
+    .course-panel-inner { width: min(100%, 600px); }
+    .guide-box { padding: 30px; }
+    .lesson { padding: 65px 0 55px; }
+    .lesson-list { width: min(100%, 620px); gap: 40px; }
+    .lesson-br { display: none; }
+}
+
+/* PC：見出し・テキスト・職業・ボタンを左、人物を右。4枚のREASONは横一列 */
+@media (min-width: 1000px) {
+    .reason { padding: 54px 0 120px; }
+    .reason-slider { gap: 20px; padding-inline: 24px; }
+    .reason-slider li { flex-basis: calc((100% - 60px) / 4); }
+    .course-overview { padding-bottom: 32px; }
+    .course-panel { padding: 50px 0 80px; }
+    .course-panel-inner { width: min(88%, 1080px); display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-auto-rows: min-content; align-items: center; gap: 20px 46px; }
+    .course-stage { display: contents; }
+    .course-copy { grid-column: 1; grid-row: 1; padding: 0; }
+    .course-visual,.course-panel--web .course-visual { grid-column: 2; grid-row: 1 / 4; width: 100%; margin: 0; align-self: center; }
+    .course-category { font-size: 19px; }
+    .course-name { font-size: clamp(30px,3vw,43px); }
+    .course-points { margin-bottom: 16px; }
+    .course-description { width: 100%; font-size: 16px; line-height: 1.8; }
+    .course-panel--office .course-info { padding: 20px 24px 25px; }
+    .course-panel--office .course-description { width: 100%; }
+    .course-panel--office .course-info::before { width: 100%; left: 0; border-radius: 0 48px 0 0; }
+    .course-qualification { max-width: 100%; font-size: 16px; }
+    .course-jobs { grid-column: 1; grid-row: 2; margin: 0; width: 100%; text-align: left; }
+    .course-jobs li { min-height: 38px; font-size: 14px; }
+    .course-detail-btn { grid-column: 1; grid-row: 3; margin: 18px auto 0; width: min(85%, 350px); }
+    .guide-inner { padding-top: 36px; }
+    .guide-box { grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; padding: 32px; }
+    .guide-item + .guide-item { border-left: 1px solid #d9e3e6; padding-left: 40px; }
+    .guide-btn { min-height: 58px; }
+    .lesson-list { width: 100%; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; margin-top: 40px; }
+    .lesson-step-title { font-size: clamp(16px,1.6vw,21px); gap: 10px; }
+    .lesson-card { padding: 13px 5% 25px; }
+    .lesson-card h4 { font-size: clamp(16px,1.7vw,21px); }
+    .lesson-description { font-size: 14px; }
+}
+@media (min-width: 768px) and (max-width: 999px) {
+    .global-nav ul { gap: 14px; }
+    .global-nav { padding-left: 14px; }
+    .global-nav a { font-size: 12px; }
+    .global-nav li:last-child a { font-size: 12px; padding-inline: 10px 7px; gap: 6px; }
+}
+@media (max-width: 359px) {
+    .course-copy { padding-inline: 5%; }
+    .course-name { font-size: 21px; }
+    .course-panel--office .course-info::before { left: -5.6%; }
+    .course-description { font-size: 11.5px; }
+    .course-visual { margin-top: 108px; }
+    .course-panel--web .course-visual { margin-top: 65px; }
+    .guide-btn { font-size: 13px; gap: 6px; }
+    .lesson-step-title { gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+/* ヒーローの重なり順を調整 */
+.hero-decoration {
+    z-index: auto;
+}
+
+/* メンフィス装飾 */
+.memphis-line,
+.memphis-shape {
+    z-index: 1;
+}
+
+/* 女性 */
+.hero-woman {
+    z-index: 2;
+}
+
+/* 白いアーチ */
+.hero-arch {
+    z-index: 3;
+}
+
+/* 募集バッジ */
+.hero-badge {
+    z-index: 4;
+}
+@media screen and (max-width: 767px) {
+    .intro-text {
+        width: 76%;
+        line-height: 1.9;
+    }
+}
+@media screen and (max-width: 767px) {
+    .course-text {
+        width: 76%;
+    }
+
+    .course-panel--web .course-description {
+        width: 62%;
+    }
+}
+/* 格子模様を波線まで表示する */
+.guide-wave {
+    background: transparent;
+}
+
+.guide-wave path {
+    fill: var(--course-web);
 }

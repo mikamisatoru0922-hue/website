@@ -18,7 +18,7 @@ const toggleMenu = () => {
 hamburger.addEventListener("click", toggleMenu);
 
 globalNav.addEventListener("click", (e) => {
-    if (e.target.closest("a")) {
+    if (e.target.closest("a") && globalNav.classList.contains("is-open")) {
         toggleMenu();
     }
 });
@@ -86,3 +86,38 @@ floatingClose.addEventListener("click", () => {
 });
 
 updateFloatingBriefing();
+const reasonSlider = document.querySelector(".reason-slider");
+
+let isDragging = false;
+let startX = 0;
+let startScroll = 0;
+
+reasonSlider.addEventListener("pointerdown", (e) => {
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+
+    isDragging = true;
+    startX = e.clientX;
+    startScroll = reasonSlider.scrollLeft;
+
+    reasonSlider.classList.add("is-dragging");
+    reasonSlider.setPointerCapture(e.pointerId);
+});
+
+reasonSlider.addEventListener("pointermove", (e) => {
+    if (!isDragging) return;
+
+    reasonSlider.scrollLeft = startScroll - (e.clientX - startX);
+});
+
+function stopDragging() {
+    isDragging = false;
+    reasonSlider.classList.remove("is-dragging");
+}
+
+reasonSlider.addEventListener("pointerup", stopDragging);
+reasonSlider.addEventListener("pointercancel", stopDragging);
+reasonSlider.addEventListener("lostpointercapture", stopDragging);
+
+reasonSlider.addEventListener("dragstart", (e) => {
+    e.preventDefault();
+});

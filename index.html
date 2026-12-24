@@ -8,9 +8,6 @@
         <script src="js/script.js" defer></script>
     </head>
     <body>
-        <!--  -->
-        <img src="img/test.webp" alt="">
-        <!--  -->
         <header class="header">
             <a href="index.html" class="logo">
                 <img src="img/logo.svg" alt="キャリアート株式会社" />
@@ -18,6 +15,7 @@
 
             <button
                 class="hamburger"
+                aria-controls="global-nav"
                 type="button"
                 aria-label="メニューを開く"
                 aria-expanded="false"
@@ -40,20 +38,71 @@
         <main>
             <section class="hero">
                 <div class="hero-decoration" aria-hidden="true">
-                    <img src="img/line-cyan.svg" class="memphis-line line-01" alt="" />
-                    <img src="img/line-yellow.svg" class="memphis-line line-02" alt="" />
-                    <img src="img/line-white.svg" class="memphis-line line-03" alt="" />
-                    <img src="img/line-cyan.svg" class="memphis-line line-04" alt="" />
-                    <img src="img/line-yellow.svg" class="memphis-line line-05" alt="" />
-                    <img src="img/line-white.svg" class="memphis-line line-06" alt="" />
-                    <img src="img/line-yellow.svg" class="memphis-line line-07" alt="" />
-                    <img src="img/line-cyan.svg" class="memphis-line line-08" alt="" />
-                    <img src="img/line-white.svg" class="memphis-line line-09" alt="" />
-                    <img src="img/memphis-circle-ring.svg" class="memphis-shape memphis-ring" alt="" />
-                    <img src="img/memphis-circle-fill.svg" class="memphis-shape memphis-disc" alt="" />
-                    <img src="img/memphis-dots.svg" class="memphis-shape memphis-dots" alt="" />
+                    <img
+                        src="img/line-cyan.svg"
+                        class="memphis-line line-01"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-yellow.svg"
+                        class="memphis-line line-02"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-white.svg"
+                        class="memphis-line line-03"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-cyan.svg"
+                        class="memphis-line line-04"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-yellow.svg"
+                        class="memphis-line line-05"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-white.svg"
+                        class="memphis-line line-06"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-yellow.svg"
+                        class="memphis-line line-07"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-cyan.svg"
+                        class="memphis-line line-08"
+                        alt=""
+                    />
+                    <img
+                        src="img/line-white.svg"
+                        class="memphis-line line-09"
+                        alt=""
+                    />
+                    <img
+                        src="img/memphis-circle-ring.svg"
+                        class="memphis-shape memphis-ring"
+                        alt=""
+                    />
+                    <img
+                        src="img/memphis-circle-fill.svg"
+                        class="memphis-shape memphis-disc"
+                        alt=""
+                    />
+                    <img
+                        src="img/memphis-dots.svg"
+                        class="memphis-shape memphis-dots"
+                        alt=""
+                    />
                     <picture>
-                        <source media="(min-width: 768px)" srcset="img/arch-pc.svg" />
+                        <source
+                            media="(min-width: 768px)"
+                            srcset="img/arch-pc.svg"
+                        />
                         <img src="img/arch.svg" alt="" class="hero-arch" />
                     </picture>
                 </div>
@@ -80,42 +129,27 @@
                     <img src="img/badge.svg" alt="募集中のコースを見る" />
                 </a>
             </section>
-            <div class="hero-step">
-                <picture>
-                    <source media="(min-width: 768px)" srcset="img/step-pc.svg" />
-                    <img src="img/step.svg" alt="Step To A New Career." />
-                </picture>
-            </div>
             <!-- 学校紹介 -->
             <section class="intro" id="about">
-                <div class="intro-decoration" aria-hidden="true">
-                    <img src="img/line-yellow.svg" class="intro-line il-01" alt="" />
-                    <img src="img/line-cyan.svg" class="intro-line il-02" alt="" />
-                    <img src="img/line-cyan.svg" class="intro-line il-03" alt="" />
-                    <img src="img/line-yellow.svg" class="intro-line il-04" alt="" />
-                    <span class="intro-circle"></span>
-                    <span class="intro-dots"></span>
-                </div>
                 <div class="intro-inner">
-                    <div class="intro-heading">
-                        <h2>
-                            未経験から、<br />
-                            仕事につながる一歩を。
-                        </h2>
-
-                        <img
-                            src="img/intro-laptop.webp"
-                            class="intro-laptop"
-                            alt=""
-                        />
-                    </div>
-
+                    <h2 class="intro-catch">
+                        学ぶことから、<br />働く未来へ。
+                    </h2>
                     <p class="intro-text">
-                        キャリアートは、札幌大通公園近くの職業訓練校です。
-                        パソコンの基礎からWebデザインまで、
-                        仕事に役立つスキルを学び、
-                        <span>新しいキャリアへの一歩</span>をサポートします。
+                        未経験からでも、新しい可能性は広がります。キャリアートでは、<strong>実践的なスキルの習得</strong>から就職活動まで、一人ひとりの目標に寄り添い、次のステップを応援します。
                     </p>
+                    <div class="intro-art" aria-hidden="true">
+                        <span class="intro-circle"></span>
+                        <span class="intro-dots"></span>
+                        <div class="intro-device">
+                            <img
+                                src="img/intro-laptop.webp"
+                                alt=""
+                                class="intro-laptop"
+                            />
+                            <span class="intro-rays"></span>
+                        </div>
+                    </div>
                 </div>
             </section>
             <!-- キャリアートの強み -->
@@ -129,9 +163,7 @@
                     </h2>
 
                     <p class="reason-text">
-                        基礎から実践、就職に向けた準備まで。
-                        キャリアートでは、これからの仕事に必要なスキルと、
-                        <span>新しい可能性</span>を育てます。
+                        キャリアートでは生徒の就職を第一に考えて、現代の仕事の在り方とそれに対する<span>スキル獲得</span>を優先しています。
                     </p>
                 </div>
                 <!-- 横スライダー -->
@@ -162,45 +194,59 @@
             </section>
             <!-- コース紹介 -->
             <section class="course" id="course">
-                <!-- 黄色の帯とオレンジのアーチ -->
-                <svg class="course-curve course-curve-top" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
-                    <path class="course-arc-band" d="M0 96 Q720 -76 1440 96 V180 H0 Z" />
-                    <path class="course-arc-orange" d="M0 180 Q720 4 1440 180 V180 H0 Z" />
-                </svg>
-
                 <div class="course-overview">
-                    <h2 class="course-title">
-                        <img src="img/course-title.svg" alt="コース紹介" />
+                    <h2 class="section-heading course-title">
+                        <span aria-hidden="true" class="section-en"
+                            >COURSE</span
+                        >
+                        <span class="section-jp">コース紹介</span>
                     </h2>
                     <p class="course-text">
                         パソコンの基礎から、Webデザイン・AIの活用まで。
                         初めて学ぶ方も、新しい分野に挑戦したい方も、一歩ずつ。
-                        実践を通して、<strong>仕事につながる力</strong>を身につけます。
+                        実践を通して、仕事につながる力を身につけます。
                     </p>
                 </div>
 
-                <!-- オレンジ → 水色 -->
-                <svg class="course-curve course-wave course-wave-office" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-                    <path class="course-wave-edge" d="M1440 42 C1190 0 1000 0 720 42 S240 90 0 42 V90 H1440 Z" />
+                <!-- 白 → 水色 -->
+                <svg
+                    class="course-curve course-wave course-wave-office"
+                    viewBox="0 0 1440 90"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        class="course-wave-edge"
+                        d="M1440 42 C1190 0 1000 0 720 42 S240 90 0 42 V90 H1440 Z"
+                    />
                 </svg>
 
                 <!-- 基礎科 -->
                 <article class="course-panel course-panel--office">
                     <div class="course-panel-inner">
                         <div class="course-stage">
-                            <!-- 人物・PC・装飾は course-office-visual.webp -->
-                            <div class="course-visual" aria-hidden="true"></div>
+                            <img
+                                class="course-visual"
+                                src="img/course-office-visual.webp"
+                                alt=""
+                            />
                             <div class="course-copy">
                                 <p class="course-category">基礎科</p>
                                 <h3 class="course-name">ビジネスパソコン科</h3>
-                                <ul class="course-points">
-                                    <li>パソコン初心者も安心</li>
-                                    <li>仕事に役立つオフィスソフト！</li>
-                                </ul>
-                                <p class="course-description">
-                                    パソコンの基本操作から Word・Excel・PowerPoint、ビジネスマナーまで、
-                                    仕事に必要な基礎を学びます。
-                                </p>
+                                <div class="course-info">
+                                    <ul class="course-points">
+                                        <li>パソコン初心者も安心</li>
+                                        <li>仕事に役立つオフィスソフト！</li>
+                                    </ul>
+                                    <p class="course-description">
+                                        パソコンの基本操作から
+                                        Word・Excel・PowerPoint、ビジネスマナーまで、
+                                        仕事に必要な基礎を学びます。
+                                    </p>
+                                    <p class="course-qualification">
+                                        CS試験・MOS資格対策も充実
+                                    </p>
+                                </div>
                             </div>
                         </div>
 
@@ -216,7 +262,11 @@
 
                         <!-- 詳細ページのURLは後から設定 -->
                         <a href="#" class="course-detail-btn">
-                            <svg class="course-btn-rays" viewBox="0 0 54 54" aria-hidden="true">
+                            <svg
+                                class="course-btn-rays"
+                                viewBox="0 0 54 54"
+                                aria-hidden="true"
+                            >
                                 <path d="M47 2 V24 M17 8 L33 25 M2 42 L24 46" />
                             </svg>
                             コース詳細を見る
@@ -226,16 +276,27 @@
                 </article>
 
                 <!-- 水色 → 紫色 -->
-                <svg class="course-curve course-wave course-wave-web" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-                    <path class="course-wave-edge" d="M1440 48 C1170 85 955 70 720 28 S260 0 0 48 V90 H1440 Z" />
+                <svg
+                    class="course-curve course-wave course-wave-web"
+                    viewBox="0 0 1440 90"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        class="course-wave-edge"
+                        d="M1440 48 C1170 85 955 70 720 28 S260 0 0 48 V90 H1440 Z"
+                    />
                 </svg>
 
                 <!-- 実践科 -->
                 <article class="course-panel course-panel--web">
                     <div class="course-panel-inner">
                         <div class="course-stage">
-                            <!-- 人物・PC・装飾は course-web-visual.webp -->
-                            <div class="course-visual" aria-hidden="true"></div>
+                            <img
+                                class="course-visual"
+                                src="img/course-web-visual.webp"
+                                alt=""
+                            />
                             <div class="course-copy">
                                 <p class="course-category">実践科</p>
                                 <h3 class="course-name">WEB デザイン科</h3>
@@ -244,7 +305,8 @@
                                     <li>グラフィックデザインの基礎！</li>
                                 </ul>
                                 <p class="course-description">
-                                    HTML・CSS・JavaScript や Illustrator・Photoshop を学び、
+                                    HTML・CSS・JavaScript や
+                                    Illustrator・Photoshop を学び、
                                     Webサイトやバナーの制作スキルを身につけます。
                                 </p>
                             </div>
@@ -262,7 +324,11 @@
 
                         <!-- 詳細ページのURLは後から設定 -->
                         <a href="#" class="course-detail-btn">
-                            <svg class="course-btn-rays" viewBox="0 0 54 54" aria-hidden="true">
+                            <svg
+                                class="course-btn-rays"
+                                viewBox="0 0 54 54"
+                                aria-hidden="true"
+                            >
                                 <path d="M47 2 V24 M17 8 L33 25 M2 42 L24 46" />
                             </svg>
                             コース詳細を見る
@@ -270,12 +336,137 @@
                         </a>
                     </div>
                 </article>
-
-                <!-- 紫色の二重アーチ -->
-                <svg class="course-curve course-curve-bottom" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
-                    <path class="course-end-band" d="M0 0 H1440 V70 Q720 274 0 70 Z" />
-                    <path class="course-end-edge" d="M0 0 H1440 V10 Q720 214 0 10 Z" />
+            </section>
+            <!-- 説明会・会社概要への案内 -->
+            <section class="company-guide" id="company-guide">
+                <svg
+                    class="guide-wave"
+                    viewBox="0 0 1440 100"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M0 0 H1440 V48
+             C1200 -5 970 -1 720 32
+             C470 65 280 80 0 30 Z"
+                    />
                 </svg>
+                <div class="guide-inner">
+                    <h2 class="guide-title">
+                        キャリアートについて詳しく<br />知りたい方はこちらから
+                    </h2>
+                    <div class="guide-box">
+                        <div class="guide-item">
+                            <p class="guide-note">お気軽にご相談ください。</p>
+                            <a
+                                href="contact.html"
+                                class="guide-btn guide-btn-contact"
+                            >
+                                説明会・お問い合わせ<span aria-hidden="true"
+                                    >→</span
+                                >
+                            </a>
+                        </div>
+                        <div class="guide-item">
+                            <p class="guide-sub">
+                                新しいキャリアへの一歩をサポート。
+                            </p>
+                            <p class="guide-copy">人と仕事を、学びでつなぐ</p>
+                            <a
+                                href="company.html"
+                                class="guide-btn guide-btn-company"
+                            >
+                                会社概要はこちら<span aria-hidden="true"
+                                    >→</span
+                                >
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 授業の流れ -->
+            <section class="lesson" id="lesson">
+                <div class="lesson-inner">
+                    <h2 class="section-heading lesson-title">
+                        <span aria-hidden="true" class="section-en"
+                            >LESSON</span
+                        >
+                        <span class="section-jp">授業の流れ</span>
+                    </h2>
+                    <p class="lesson-catch">
+                        「わかる」を<strong>「デキル」</strong>に。
+                    </p>
+                    <p class="lesson-intro">
+                        基礎知識の習得から実践的な課題まで、<br
+                            class="lesson-br"
+                        />段階的に学ぶことで、仕事に<br
+                            class="lesson-br"
+                        />活かせるスキルを身につけます。
+                    </p>
+                    <ol class="lesson-list">
+                        <li class="lesson-step">
+                            <h3 class="lesson-step-title">
+                                <span>STEP <b>1</b></span> 基礎を学ぶ
+                            </h3>
+                            <div class="lesson-card">
+                                <img
+                                    class="lesson-photo"
+                                    src="img/lesson-01.webp"
+                                    alt="講師の解説を受ける授業のイメージ"
+                                    loading="lazy"
+                                />
+                                <p class="lesson-label">LEARN</p>
+                                <h4>
+                                    未経験から、<strong>デキル自分</strong>へ。
+                                </h4>
+                                <p class="lesson-description">
+                                    講師の解説や実演を通じて、基本的な知識や操作方法を学びます。未経験の方でも安心して学べるよう、基礎から段階的に理解を深めていきます。
+                                </p>
+                            </div>
+                        </li>
+                        <li class="lesson-step">
+                            <h3 class="lesson-step-title">
+                                <span>STEP <b>2</b></span> 実践して身につける
+                            </h3>
+                            <div class="lesson-card">
+                                <img
+                                    class="lesson-photo"
+                                    src="img/lesson-02.webp"
+                                    alt="パソコンを操作して演習に取り組む授業のイメージ"
+                                    loading="lazy"
+                                />
+                                <p class="lesson-label">PRACTICE</p>
+                                <h4>
+                                    繰り返し実践し、<strong>自分の力</strong>に。
+                                </h4>
+                                <p class="lesson-description">
+                                    学んだ知識を活かし、パソコンを操作しながら演習や課題に取り組みます。繰り返し実践することで、理解を深め、確かなスキルを身につけます。
+                                </p>
+                            </div>
+                        </li>
+                        <li class="lesson-step">
+                            <h3 class="lesson-step-title">
+                                <span>STEP <b>3</b></span> 応用力を高める
+                            </h3>
+                            <div class="lesson-card">
+                                <img
+                                    class="lesson-photo"
+                                    src="img/lesson-03.webp"
+                                    alt="講師から制作課題のアドバイスを受ける授業のイメージ"
+                                    loading="lazy"
+                                />
+                                <p class="lesson-label">APPLY</p>
+                                <h4>
+                                    学びを、<strong>仕事につながる力</strong>へ。
+                                </h4>
+                                <p class="lesson-description">
+                                    習得した知識や技術を活かし、より実践的な課題に挑戦します。講師のアドバイスを通じて理解を深め、自ら考える力と仕事に役立つ応用力を養います。
+                                </p>
+                            </div>
+                        </li>
+                    </ol>
+                    <p class="lesson-image-note">※授業の写真はイメージです。</p>
+                </div>
             </section>
             <!-- 受講までの流れ -->
             <section class="flow" id="flow">
@@ -418,6 +609,7 @@
                         <div class="access-map">
                             <!-- 後からGoogleマップを埋め込む -->
                             <iframe
+                                title="キャリアート株式会社の所在地（Googleマップ）"
                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2915.099873961543!2d141.34172507541095!3d43.06036697113679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0b29dfe7b49b75%3A0x9782f44a6e244506!2z44Kt44Oj44Oq44Ki44O844OI5qCq5byP5Lya56S-!5e0!3m2!1sja!2sjp!4v1797486801728!5m2!1sja!2sjp"
                                 style="border: 0"
                                 allowfullscreen=""
@@ -429,145 +621,148 @@
                 </div>
             </section>
             <!-- 新着情報 -->
-<section class="news" id="news">
+            <section class="news" id="news">
+                <div class="news-inner">
+                    <h2 class="news-title">
+                        <img src="img/news-title.svg" alt="新着情報" />
+                    </h2>
 
-    <div class="news-inner">
+                    <ul class="news-list">
+                        <li>
+                            <a href="#">
+                                <div class="news-meta">
+                                    <span class="news-category">募集情報</span>
+                                    <time datetime="2026-12-17"
+                                        >2026.12.17</time
+                                    >
+                                </div>
 
-        <h2 class="news-title">
-            <img src="img/news-title.svg" alt="新着情報">
-        </h2>
+                                <p>職業訓練コースの受講生募集について</p>
+                            </a>
+                        </li>
 
-        <ul class="news-list">
+                        <li>
+                            <a href="#">
+                                <div class="news-meta">
+                                    <span class="news-category">説明会</span>
+                                    <time datetime="2026-12-15"
+                                        >2026.12.15</time
+                                    >
+                                </div>
 
-            <li>
-                <a href="#">
-                    <div class="news-meta">
-                        <span class="news-category">募集情報</span>
-                        <time datetime="2026-12-17">2026.12.17</time>
-                    </div>
+                                <p>コース説明会の開催について</p>
+                            </a>
+                        </li>
 
-                    <p>職業訓練コースの受講生募集について</p>
-                </a>
-            </li>
+                        <li>
+                            <a href="#">
+                                <div class="news-meta">
+                                    <span class="news-category">お知らせ</span>
+                                    <time datetime="2026-12-10"
+                                        >2026.12.10</time
+                                    >
+                                </div>
 
-            <li>
-                <a href="#">
-                    <div class="news-meta">
-                        <span class="news-category">説明会</span>
-                        <time datetime="2026-12-15">2026.12.15</time>
-                    </div>
+                                <p>新着情報を公開しました。</p>
+                            </a>
+                        </li>
+                    </ul>
 
-                    <p>コース説明会の開催について</p>
-                </a>
-            </li>
-
-            <li>
-                <a href="#">
-                    <div class="news-meta">
-                        <span class="news-category">お知らせ</span>
-                        <time datetime="2026-12-10">2026.12.10</time>
-                    </div>
-
-                    <p>新着情報を公開しました。</p>
-                </a>
-            </li>
-
-        </ul>
-
-        <a href="#" class="news-more">
-            新着情報一覧を見る
-            <span aria-hidden="true">→</span>
-        </a>
-
-    </div>
-
-</section>
+                    <a href="#" class="news-more">
+                        新着情報一覧を見る
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </section>
         </main>
         <!-- フッター -->
-<!-- フッター -->
-<footer class="footer">
+        <!-- フッター -->
+        <footer class="footer">
+            <div class="footer-inner">
+                <div class="footer-main">
+                    <!-- 会社情報 -->
+                    <div class="footer-company">
+                        <a href="index.html" class="footer-logo">
+                            <img
+                                src="img/logo.svg"
+                                alt="キャリアート株式会社"
+                            />
+                        </a>
 
-    <div class="footer-inner">
+                        <p class="footer-company-name">キャリアート株式会社</p>
 
-        <div class="footer-main">
+                        <address class="footer-address">
+                            〒060-0042<br />
+                            北海道札幌市中央区大通西8丁目2-39<br />
+                            北大通ビル4F
+                        </address>
 
-            <!-- 会社情報 -->
-            <div class="footer-company">
+                        <a href="tel:0115968164" class="footer-tel">
+                            TEL 011-596-8164
+                        </a>
+                    </div>
 
-                <a href="index.html" class="footer-logo">
-                    <img src="img/logo.svg" alt="キャリアート株式会社">
+                    <!-- メインナビゲーション -->
+                    <nav class="footer-nav" aria-label="フッターナビゲーション">
+                        <ul>
+                            <li><a href="#about">学校案内</a></li>
+                            <li><a href="#course">コース紹介</a></li>
+                            <li><a href="#lesson">授業の流れ</a></li>
+                            <li><a href="#flow">受講までの流れ</a></li>
+                            <li><a href="#news">新着情報</a></li>
+                            <li><a href="#access">アクセス</a></li>
+                            <li>
+                                <a href="contact.html">説明会・お問い合わせ</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- フッター下段 -->
+                <div class="footer-bottom">
+                    <nav class="footer-sub-nav" aria-label="企業情報">
+                        <ul>
+                            <li><a href="company.html">会社概要</a></li>
+                            <li><a href="sitemap.html">サイトマップ</a></li>
+                            <li>
+                                <a href="privacy.html">プライバシーポリシー</a>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <p class="footer-copy">
+                        <small>&copy; 2026 キャリアート株式会社</small>
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <!-- 追従する説明会申込みボタン -->
+        <aside
+            class="briefing-card floating-briefing"
+            aria-label="説明会申込み"
+        >
+            <img src="img/briefing-woman.webp" class="briefing-woman" alt="" />
+
+            <div class="briefing-content">
+                <p class="briefing-sub">ちょっと気になる、そんな方へ</p>
+                <h3 class="briefing-title">まずは一歩、説明会から。</h3>
+
+                <a
+                    href="contact.html"
+                    class="briefing-btn floating-briefing-btn"
+                >
+                    説明会に申し込む
+                    <span aria-hidden="true">→</span>
                 </a>
-
-                <p class="footer-company-name">
-                    キャリアート株式会社
-                </p>
-
-                <address class="footer-address">
-                    〒060-0042<br>
-                    北海道札幌市中央区大通西8丁目2-39<br>
-                    北大通ビル4F
-                </address>
-
-                <a href="tel:0115968164" class="footer-tel">
-                    TEL 011-596-8164
-                </a>
-
             </div>
 
-            <!-- メインナビゲーション -->
-            <nav class="footer-nav" aria-label="フッターナビゲーション">
-                <ul>
-                    <li><a href="#about">学校案内</a></li>
-                    <li><a href="#course">コース紹介</a></li>
-                    <li><a href="#flow">受講までの流れ</a></li>
-                    <li><a href="#news">新着情報</a></li>
-                    <li><a href="#access">アクセス</a></li>
-                    <li><a href="contact.html">説明会・お問い合わせ</a></li>
-                </ul>
-            </nav>
-
-        </div>
-
-        <!-- フッター下段 -->
-        <div class="footer-bottom">
-
-            <nav class="footer-sub-nav" aria-label="企業情報">
-                <ul>
-                    <li><a href="company.html">会社概要</a></li>
-                    <li><a href="sitemap.html">サイトマップ</a></li>
-                    <li><a href="privacy.html">プライバシーポリシー</a></li>
-                </ul>
-            </nav>
-
-            <p class="footer-copy">
-                <small>&copy; 2026 キャリアート株式会社</small>
-            </p>
-
-        </div>
-
-    </div>
-
-</footer><!-- 追従する説明会申込みボタン -->
-<aside class="briefing-card floating-briefing" aria-label="説明会申込み">
-
-    <img src="img/briefing-woman.webp" class="briefing-woman" alt="">
-
-    <div class="briefing-content">
-        <p class="briefing-sub">ちょっと気になる、そんな方へ</p>
-        <h3 class="briefing-title">まずは一歩、説明会から。</h3>
-
-        <a href="contact.html" class="briefing-btn floating-briefing-btn">
-            説明会に申し込む
-            <span aria-hidden="true">→</span>
-        </a>
-    </div>
-
-    <button type="button"
-            class="floating-briefing-close"
-            aria-label="閉じる">
-        ×
-    </button>
-
-</aside>
+            <button
+                type="button"
+                class="floating-briefing-close"
+                aria-label="閉じる"
+            >
+                ×
+            </button>
+        </aside>
     </body>
 </html>
