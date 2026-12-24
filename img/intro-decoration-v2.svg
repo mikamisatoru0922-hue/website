@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 213.86 193.73">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #51d2e4;
+        opacity: .38;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-4 {
+        fill: #ff0;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" y="87.5" width="170.4" height="106.23"/>
+    </clipPath>
+  </defs>
+  <g id="_レイヤー_1-2" data-name="レイヤー 1">
+    <g>
+      <circle class="cls-1" cx="137.89" cy="75.98" r="75.98"/>
+      <g class="cls-3">
+        <g>
+          <g id="_リピートグリッド_" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="11.53" cy="106.1" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-2" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="46.95" cy="106.1" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-3" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="82.36" cy="106.1" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-4" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="117.78" cy="106.1" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-5" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="153.2" cy="106.1" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-6" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="11.53" cy="140.32" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-7" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="46.95" cy="140.32" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-8" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="82.36" cy="140.32" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-9" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="117.78" cy="140.32" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-10" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="11.53" cy="174.54" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-11" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="46.95" cy="174.54" rx="8.22" ry="7.94"/>
+          </g>
+          <g id="_リピートグリッド_-12" data-name="&amp;lt;リピートグリッド&amp;gt;">
+            <ellipse class="cls-4" cx="82.36" cy="174.54" rx="8.22" ry="7.94"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
